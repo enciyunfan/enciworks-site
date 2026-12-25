@@ -1,0 +1,282 @@
+{
+  "checkedAt": "2026-12-25",
+  "developer": {
+    "displayName": "Enci Wang",
+    "storeSellerName": "恩赐 王",
+    "siteName": "Enci Works",
+    "developerPage": "https://apps.apple.com/developer/id1516821166",
+    "contactEmail": "wecwinning@gmail.com",
+    "domain": "enciworks.top",
+    "legacyHost": "enciyunfan.github.io"
+  },
+  "otherApps": [
+    {
+      "name": "Tilebird: American Mahjong",
+      "site": "https://tilebird.club"
+    },
+    {
+      "name": "Pagefellow: Classic Book Club",
+      "site": "https://pagefellow.top"
+    },
+    {
+      "name": "StarMeow: Cat Tarot Reading",
+      "site": "https://www.starmeow.club"
+    }
+  ],
+  "apps": [
+    {
+      "slug": "wattpane",
+      "status": "live",
+      "names": {
+        "en": "Wattpane: Local Solar Display",
+        "de": "Wattpane: Lokale PV-Anzeige",
+        "fr": "Wattpane: Solaire chez vous",
+        "it": "Wattpane: Solare in casa",
+        "es": "Wattpane: Solar en casa"
+      },
+      "oneLiner": "Live solar, home battery, grid and EV charger display that reads your devices over your own Wi-Fi.",
+      "storeUrl": "https://apps.apple.com/app/id6847901815",
+      "version": "1.0.1",
+      "minIOS": "18.0",
+      "devices": [
+        "iPhone",
+        "iPad",
+        "iPhone Duo"
+      ],
+      "schemaApplicationCategory": "UtilitiesApplication",
+      "defaultLang": "en",
+      "siteLangs": [
+        "en",
+        "de",
+        "fr",
+        "it",
+        "es"
+      ],
+      "price": {
+        "USD": 12.99,
+        "EUR": 12.99
+      },
+      "free": false,
+      "familySharing": false,
+      "limitCount": 4,
+      "trademarks": [
+        "Fronius",
+        "KOSTAL",
+        "go-e",
+        "sonnen"
+      ]
+    },
+    {
+      "slug": "keypane",
+      "status": "live",
+      "names": {
+        "en": "Keypane: Local Hub Remote",
+        "de": "Keypane: Lokale Hub-Steuerung",
+        "fr": "Keypane : télécommande locale",
+        "nl": "Keypane: lokale hubbediening",
+        "it": "Keypane: telecomando locale",
+        "es": "Keypane: mando local para hub"
+      },
+      "oneLiner": "A local Wi-Fi remote for Harmony Hub that keeps working when the internet or the cloud is down.",
+      "storeUrl": "https://apps.apple.com/app/id6847902021",
+      "version": "1.0.1",
+      "minIOS": "18.0",
+      "devices": [
+        "iPhone",
+        "iPad",
+        "iPhone Duo"
+      ],
+      "schemaApplicationCategory": "UtilitiesApplication",
+      "defaultLang": "en",
+      "siteLangs": [
+        "en",
+        "de",
+        "fr",
+        "nl",
+        "it",
+        "es"
+      ],
+      "price": {
+        "USD": 9.99
+      },
+      "free": false,
+      "familySharing": true,
+      "limitCount": 3,
+      "trademarks": [
+        "Logitech",
+        "Harmony"
+      ]
+    },
+    {
+      "slug": "pegcraft",
+      "status": "live",
+      "names": {
+        "en": "Pegcraft: Cribbage & Coach"
+      },
+      "oneLiner": "Offline cribbage with a coach that shows why one discard beats another.",
+      "storeUrl": "https://apps.apple.com/app/id6847902274",
+      "version": "1.0.1",
+      "minIOS": "18.0",
+      "devices": [
+        "iPhone",
+        "iPad",
+        "iPhone Duo"
+      ],
+      "schemaApplicationCategory": "GameApplication",
+      "defaultLang": "en",
+      "siteLangs": [
+        "en"
+      ],
+      "price": {
+        "USD": 14.99
+      },
+      "free": false,
+      "familySharing": true,
+      "limitCount": 2,
+      "trademarks": []
+    },
+    {
+      "slug": "split",
+      "status": "live",
+      "names": {
+        "en": "SplitLap - Track & Lap Review",
+        "zh-Hans": "SPLIT · 赛道视频与圈速复盘"
+      },
+      "oneLiner": "Offline track-day review: onboard video, corner notes and lap times side by side.",
+      "storeUrl": "https://apps.apple.com/app/id6848413477",
+      "version": "1.1.0",
+      "minIOS": "17.0",
+      "devices": [
+        "iPhone",
+        "iPad",
+        "iPhone Duo"
+      ],
+      "schemaApplicationCategory": "SportsApplication",
+      "defaultLang": "en",
+      "siteLangs": [
+        "en",
+        "zh-Hans"
+      ],
+      "price": {},
+      "free": true,
+      "familySharing": null,
+      "limitCount": 3,
+      "trademarks": [
+        "GoPro",
+        "AiM"
+      ]
+    },
+    {
+      "slug": "amizu",
+      "status": "in_review",
+      "names": {
+        "en": "Amizu: Crochet Chart Proof",
+        "ja": "Amizu - かぎ針の編み図作成と検査"
+      },
+      "oneLiner": "Draw crochet charts, find skipped or double-worked stitches, and export a clean PDF.",
+      "storeUrl": null,
+      "version": null,
+      "minIOS": "18.0",
+      "devices": [
+        "iPhone",
+        "iPad",
+        "iPhone Duo"
+      ],
+      "schemaApplicationCategory": "DesignApplication",
+      "defaultLang": "en",
+      "siteLangs": [
+        "en",
+        "ja"
+      ],
+      "price": {
+        "JPY": 2400
+      },
+      "free": false,
+      "familySharing": true,
+      "limitCount": 2,
+      "trademarks": []
+    },
+    {
+      "slug": "evenhead",
+      "status": "in_review",
+      "names": {
+        "en": "Evenhead: Drum Tuner",
+        "de": "Evenhead: Drum Tuner",
+        "fr": "Evenhead : accordeur batterie",
+        "es": "Evenhead: afinador de batería",
+        "it": "Evenhead: accordatore batteria",
+        "pt-BR": "Evenhead: Afinador de Bateria",
+        "nl": "Evenhead: drums stemmen",
+        "ja": "Evenhead: ドラムチューナー",
+        "ko": "Evenhead: 드럼 튜너",
+        "zh-Hant": "Evenhead：爵士鼓調音",
+        "zh-Hans": "Evenhead：架子鼓调音"
+      },
+      "oneLiner": "Tap beside each lug and see which ones sound higher or lower than the rest.",
+      "storeUrl": null,
+      "version": null,
+      "minIOS": "17.0",
+      "devices": [
+        "iPhone",
+        "iPad",
+        "iPhone Duo"
+      ],
+      "schemaApplicationCategory": "MultimediaApplication",
+      "defaultLang": "en",
+      "siteLangs": [
+        "en",
+        "de",
+        "fr",
+        "es",
+        "it",
+        "pt-BR",
+        "nl",
+        "ja",
+        "ko",
+        "zh-Hant",
+        "zh-Hans"
+      ],
+      "price": {
+        "USD": 14.99
+      },
+      "free": false,
+      "familySharing": true,
+      "limitCount": 4,
+      "trademarks": []
+    },
+    {
+      "slug": "jasscoach",
+      "status": "live",
+      "names": {
+        "de": "Jass Coach: Schieber lernen",
+        "en": "Jass Coach: Learn Schieber",
+        "fr": "Jass Coach : jouer au Chibre",
+        "it": "Jass Coach: impara lo Schieber"
+      },
+      "oneLiner": "Play Swiss Schieber alone and offline, and look up what every trick revealed.",
+      "storeUrl": "https://apps.apple.com/app/id6850710222",
+      "version": "1.0.0",
+      "minIOS": "18.0",
+      "devices": [
+        "iPhone",
+        "iPad",
+        "iPhone Duo"
+      ],
+      "schemaApplicationCategory": "GameApplication",
+      "defaultLang": "de",
+      "siteLangs": [
+        "de",
+        "en",
+        "fr",
+        "it"
+      ],
+      "price": {
+        "CHF": 14.9
+      },
+      "free": false,
+      "familySharing": true,
+      "limitCount": 3,
+      "trademarks": []
+    }
+  ]
+}

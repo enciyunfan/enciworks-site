@@ -1,0 +1,156 @@
+import { MAIL, privacyDoc, supportDoc } from "./legal-common";
+import type { LegalCopy, ProductCopy } from "./types";
+
+export const product: Record<string, ProductCopy> = {
+  en: {
+    title: "Track-day video and lap review on iPhone & iPad — SplitLap",
+    description: "SplitLap (SPLIT) compares onboard clips corner by corner, keeps notes and shows lap pace from timing CSVs. Free, offline, no account.",
+    h1: "Review your onboard video before the next session",
+    lead: "SplitLap, shown as SPLIT inside the app, finds the corner you want to work on, keeps your note next to the frame, and puts the next clip beside it.",
+    heroAlt: "SPLIT on iPhone: the heading Race yourself, a drawing of a black and red track car and a button to import a video or file.",
+    pricing: "Free, with no in-app purchases.",
+    demoNote: "Screens show sample data and simulated frames.",
+    features: [
+      { title: "Two laps on track at the same time", text: "Load a timing CSV and replay two of your laps in 3D, or your fastest lap against a theoretical one put together from your best three sectors. Switch between chase, side and top-down cameras, and export a clip.", alt: "3D Chase on iPad: a white and a red car side by side on a banked track, 120 km/h for the real lap, 121 km/h for the theoretical lap, which is 0.74 m ahead." },
+      { title: "Go out with one thing to fix", text: "Pause the video at a corner and tap “Remember This” to keep the frame with a braking point, gear and a note, typed or spoken. Pin one as your next-session focus, and the next clip opens on that corner.", alt: "The next-session focus for turn 7: a cockpit frame, the question Can you carry your exit speed to the end of the straight, and a button to import the next session." },
+      { title: "See where your pace varies", text: "With lap times loaded, SplitLap shows your best lap, best five in a row, clean-lap average and the turn that varies most. Tap a lap to leave it out when you were held up.", alt: "Session Debrief: best lap 01:52.368, a lap-time curve over 17 laps, best five consecutive laps 01:52.891 and the note that turn 7 varies most by 0.750 s." },
+    ],
+    compat: {
+      title: "Files it reads",
+      intro: "A plain onboard clip is enough to compare corners. Timing files add laps, sectors and 3D.",
+      head: ["File", "What you can do with it"],
+      rows: [
+        ["Video", "MP4 or MOV", "Frame-by-frame review, notes, side-by-side comparison"],
+        ["GoPro MP4", "with a GPS track", "Suggests the same place on track in both clips"],
+        ["Timing CSV", "point-by-point laps, UTF-8", "Pace, sectors, 3D laps, video and data together. Preliminary"],
+        ["AiM Race Studio CSV", "full session with GPS", "Recognised without renaming columns. Preliminary"],
+      ],
+      note: "The CSV and AiM import are new in version 1.1.0. Other loggers’ exports may need their columns matched by hand.",
+    },
+    priceTitle: "What it costs",
+    priceIntro: "Nothing. Every feature is included.",
+    freeTitle: "Included",
+    free: ["Video review, corner notes and voice notes with transcription on the device", "Side-by-side comparison of two clips", "Lap pace, sectors and 3D laps from timing files", "Export of clips, posters and a printable season yearbook", "Private garage and track history"],
+    priceNote: "There are no ads, in-app purchases or subscriptions.",
+    limitsTitle: "What SplitLap does not do",
+    limits: [
+      "The 3D view and the theoretical lap are illustrations worked out from your data. Nobody has driven that lap.",
+      "Timing CSV and AiM import are at a preliminary stage in version 1.1.0. Check the figures against your timing sheet.",
+      "It is not a live timer for the car. You use it after you have parked.",
+    ],
+    privacyTitle: "Privacy",
+    privacy: "SplitLap sends no data to us. Videos, timing files and notes stay on your device, and speech is transcribed there too.",
+    faqTitle: "Questions",
+    faq: [
+      { q: "I only have a phone or action-cam clip. Is that enough?", a: "Yes. Stop both clips at the same landmark, such as a brake board or the start of a kerb, and they play in step. You can correct by single frames." },
+      { q: "Does it change my original video?", a: "No. SplitLap works on a copy inside the app. When you export a clip, its location and device details are removed." },
+      { q: "Which columns does the CSV need?", a: "Ten columns are required and four are optional. The guide lists them with units and limits." },
+      { q: "Why is it called SPLIT on my Home Screen?", a: "SplitLap and SPLIT are the same app. The App Store uses SplitLap in English and SPLIT in Chinese." },
+    ],
+    disclaimer: "GoPro and AiM are trademarks of their owners. SplitLap is not affiliated with, endorsed or sponsored by GoPro or AiM.",
+  },
+  "zh-Hans": {
+    title: "SPLIT · 赛道日车载视频与圈速复盘，iPhone 与 iPad 离线可用",
+    description: "SPLIT（SplitLap）逐弯对照车载视频、保存弯道笔记，并从计时 CSV 看圈速。免费，离线可用，不用注册账户。",
+    h1: "上场前，先看懂上一节",
+    lead: "SPLIT 的英文名是 SplitLap。停在想改的那个弯，把画面和笔记留在一起，下一节的视频导入后就能放在旁边对照。",
+    heroAlt: "iPhone 上的 SPLIT 首页：黑红涂装的赛车图，下方是导入视频或文件的按钮。",
+    pricing: "免费，没有内购。",
+    demoNote: "图中为示例数据和模拟画面。",
+    features: [
+      { title: "让两圈同时跑", text: "导入计时 CSV 后，可以在 3D 里回放自己的两圈，也可以让最快圈对上由三段最佳成绩拼出的理论圈。可切换追车、侧拍和俯视机位，并导出短片。", alt: "iPad 上的 3D 追逐：一白一红两台车并排过弯，画面下方是两车速度和差距。" },
+      { title: "带着一件事上场", text: "视频停在某个弯，点“记住这里”，画面会和刹车点、档位、笔记存在一起，笔记可以打字，也可以说。把一个弯钉为下节重点，下次导入视频就直接打开这个弯。", alt: "7 号弯的下节重点：车内画面、要检验的问题，以及导入下一节视频的按钮。" },
+      { title: "看清哪个弯最不稳定", text: "有了圈速数据，SPLIT 会给出最快圈、最快连续五圈、干净圈均值和波动最大的弯。被别的车挡住的圈，点一下就能排除。", alt: "单节复盘页：最快圈 01:52.368，17 圈的圈速曲线，以及波动最大的 7 号弯。" },
+    ],
+    compat: {
+      title: "能读哪些文件",
+      intro: "只有普通车载视频也能逐弯对照。计时文件会再加上圈速、分段和 3D。",
+      head: ["文件", "能做什么"],
+      rows: [
+        ["视频", "MP4 或 MOV", "逐帧回看、弯道笔记、两段对照"],
+        ["GoPro MP4", "带定位轨", "建议两段视频里的同一位置"],
+        ["计时 CSV", "逐点数据，UTF-8", "圈速、分段、3D、视频与数据联动。初步支持"],
+        ["AiM Race Studio CSV", "带 GPS 的整节导出", "不用改列名即可识别。初步支持"],
+      ],
+      note: "CSV 与 AiM 导入是 1.1.0 的新功能。其他设备导出的文件可能需要手动核对列名。",
+    },
+    priceTitle: "收费吗",
+    priceIntro: "不收费，所有功能都包含在内。",
+    freeTitle: "包含",
+    free: ["视频回看、弯道笔记、语音笔记，语音在本机转成文字", "两段视频对照播放", "从计时文件查看圈速、分段和 3D 圈", "导出短片、海报和可打印的赛季年鉴", "私人车库和赛道足迹"],
+    priceNote: "没有广告、内购或订阅。",
+    limitsTitle: "SPLIT 不能做什么",
+    limits: [
+      "3D 画面和理论圈是根据数据推算的示意，不是真实跑出来的圈。",
+      "计时 CSV 和 AiM 导入在 1.1.0 中是初步支持，请和你的成绩单核对。",
+      "它不是车上的实时计时器，停好车之后再用。",
+    ],
+    privacyTitle: "隐私",
+    privacy: "SPLIT 不会向我们发送任何数据。视频、计时文件和笔记都留在你的设备上，语音也在本机转写。",
+    faqTitle: "常见问题",
+    faq: [
+      { q: "只有手机或运动相机拍的视频，够用吗？", a: "够用。两段视频各停在同一个地标，例如刹车牌或路肩起点，就能同步播放，还可以逐帧微调。" },
+      { q: "会改动我的原片吗？", a: "不会。App 使用的是自己保存的副本。导出短片时会去掉位置和设备信息。" },
+      { q: "CSV 需要哪些列？", a: "10 列必填，4 列可选。指南里列出了每一列的单位和限制。" },
+      { q: "SplitLap 和 SPLIT 是同一个 App 吗？", a: "是。App Store 英文名是 SplitLap，中文名是 SPLIT。" },
+    ],
+    disclaimer: "GoPro 和 AiM 是其各自所有者的商标。SPLIT（SplitLap）与 GoPro、AiM 没有隶属、授权或赞助关系。",
+  },
+};
+
+export const privacy: Record<string, LegalCopy> = {
+  "zh-Hans": privacyDoc("zh-Hans", { app: "SPLIT（SplitLap）",
+    onDevice: ["你导入的车载视频和计时文件、赛程与成绩文件、弯道笔记、语音笔记、车库和赛季记录，都只保存在你的 iPhone 或 iPad 上。导入时 App 会保存一份副本，原文件不会被改动。"],
+    permissions: [{ h: "权限", p: ["这些权限都是可选的，只在你用到对应功能时才会请求。"], ul: [
+      "麦克风：录制语音笔记时使用。拒绝后仍可打字记录。",
+      "语音识别：在本机把录音转成文字，录音和文字都不会上传。拒绝后仍会保留录音。",
+      "照片（仅添加）：把导出的短片存到相册时使用。App 不会读取你的相册。",
+      "通知：你确认赛程后，在你自己的场次开始前提醒你。提醒由设备本地发出。拒绝后仍可在 App 里查看赛程。",
+    ] }],
+    leaves: ["只有在你自己导出或分享短片、海报、PDF 或挑战文件时。发给谁由你决定。导出的视频会去掉位置和设备信息。"],
+    del: ["单条笔记、录音和单节数据可以在各自的页面删除。“我的”里的“资料管理”会显示占用空间，“清理缓存”会删除不再使用的缩略图和导出缓存。", "删除 App 会移除其中保存的全部内容。你已经导出的文件，以及导入前的原片，不受影响。"],
+  }),
+  en: privacyDoc("en", { app: "SplitLap (SPLIT)",
+    onDevice: ["The onboard videos and timing files you import, schedules and results, corner notes, voice notes, your garage and season records are stored only on your iPhone or iPad. Importing makes a copy inside the app. The original file is not changed."],
+    permissions: [{ h: "Permissions", p: ["All of these are optional and requested only when you use the feature."], ul: [
+      "Microphone: to record a voice note. If you decline, you can still type.",
+      "Speech recognition: turns a recording into text on the device. Neither the audio nor the text is uploaded. If you decline, the recording is kept.",
+      "Photos (add only): to save an exported clip. The app cannot read your photo library.",
+      "Notifications: once you confirm a schedule, to remind you before your own sessions. Reminders come from the device itself. If you decline, the schedule is still in the app.",
+    ] }],
+    leaves: ["Only when you export or share a clip, poster, PDF or challenge file. You decide where it goes. Location and device details are removed from exported videos."],
+    del: ["Notes, recordings and sessions can be deleted where they are shown. “Manage Data” under Me shows how much space is used, and “Clear Cache” removes thumbnails and exports that are no longer needed.", "Deleting the app removes everything stored in it. Files you exported and your original videos are not affected."],
+  }),
+};
+
+const refundFree = {
+  "zh-Hans": { h: "费用", p: ["SPLIT 完全免费，没有内购，也没有需要恢复的购买。如果对 Apple 的账单有疑问，请到 https://reportaproblem.apple.com 处理。"] },
+  en: { h: "Cost", p: ["SplitLap is free and has no in-app purchases, so there is nothing to restore. For questions about an Apple charge, use https://reportaproblem.apple.com."] },
+};
+
+export const support: Record<string, LegalCopy> = {
+  "zh-Hans": supportDoc("zh-Hans", { app: "SPLIT（SplitLap）",
+    intro: `请写信到 ${MAIL}，附上 iPhone 或 iPad 型号、iOS 版本、SPLIT 版本和发生了什么。如果是文件无法导入，请说明它由哪台设备或哪个软件导出。`,
+    topics: [
+      { h: "CSV 无法导入", p: ["请确认文件是逐点数据，不是单圈成绩汇总表，编码为 UTF-8，不超过 50 MiB 或 50 万行。各列的要求见指南：https://enciworks.top/split/zh-hans/onboard-video-csv-guide/", "AiM 文件请从 Race Studio 导出整节 CSV，并包含 GPS。CSV 与 AiM 导入目前是初步支持。"] },
+      { h: "没有计时器，只有视频", p: ["可以使用。导入 MP4 或 MOV，两段视频各停在同一个地标，就能同步对照，并可逐帧微调。"] },
+      { h: "语音没有转成文字", p: ["转写只在本机进行。请在 iOS“设置”里确认已允许 SPLIT 使用麦克风和语音识别。即使没有转写成功，录音也会保留。"] },
+      { h: "占用空间太大", p: ["打开“我的”里的“资料管理”查看占用。“清理缓存”只会删除不再使用的缩略图和导出缓存，不会删除你导入的视频。"] },
+      refundFree["zh-Hans"],
+    ],
+    newDevice: ["资料会随设备备份转移。我们没有你的数据副本，无法代为恢复。"],
+    del: ["笔记、录音和单节数据可在各自的页面删除。删除 App 会移除其中保存的全部内容，请先导出想保留的片段。"],
+  }),
+  en: supportDoc("en", { app: "SplitLap (SPLIT)",
+    intro: `Write to ${MAIL}. Please include your iPhone or iPad model, the iOS version, the SplitLap version and what happened. If a file will not import, say which device or program exported it.`,
+    topics: [
+      { h: "A CSV will not import", p: ["Check that the file holds point-by-point data, not a list of lap times, that it is saved as UTF-8 and that it is no larger than 50 MiB or 500,000 rows. The guide explains each column: https://enciworks.top/split/onboard-video-csv-guide/", "For AiM, export the full session as CSV from Race Studio with GPS included. CSV and AiM import are at a preliminary stage."] },
+      { h: "I have video but no timing device", p: ["That is enough. Import an MP4 or MOV, stop both clips at the same landmark and they play in step. You can correct by single frames."] },
+      { h: "Speech is not turned into text", p: ["Transcription happens only on the device. In the iOS Settings app, check that SplitLap may use the microphone and speech recognition. The recording is kept even if transcription fails."] },
+      { h: "The app uses too much space", p: ["“Manage Data” under Me shows what is stored. “Clear Cache” removes only thumbnails and exports that are no longer needed. It does not delete videos you imported."] },
+      refundFree.en,
+    ],
+    newDevice: ["Your data moves with a device backup. We do not have a copy and cannot restore it for you."],
+    del: ["Notes, recordings and sessions can be deleted where they are shown. Deleting the app removes everything stored in it, so export any clips you want to keep first."],
+  }),
+};

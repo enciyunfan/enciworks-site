@@ -1,0 +1,21 @@
+import type { CSSProperties } from "react";
+
+/** Colours sampled from each app's own screens. `r` is the screen corner radius as % of its width. */
+const THEMES: Record<string, { bg: string; ink: string; soft: string; accent: string; bezel: string; r: number }> = {
+  wattpane: { bg: "#0b1526", ink: "#f3f6fb", soft: "#b3bfd0", accent: "#f2b84b", bezel: "#24334b", r: 6 },
+  keypane: { bg: "#1a1c20", ink: "#f6f3ee", soft: "#bdbab4", accent: "#f7a63c", bezel: "#34373d", r: 6 },
+  pegcraft: { bg: "#2f1d11", ink: "#f8edda", soft: "#d3bfa2", accent: "#dfb868", bezel: "#54381f", r: 6 },
+  split: { bg: "#0b0b0d", ink: "#ffffff", soft: "#b9b9bf", accent: "#ff5a5f", bezel: "#323238", r: 6 },
+  amizu: { bg: "#d9e5ed", ink: "#16253e", soft: "#3f506a", accent: "#17507e", bezel: "#1b2b47", r: 6 },
+  evenhead: { bg: "#f1e2c4", ink: "#2b1c0c", soft: "#5f4b33", accent: "#7d4300", bezel: "#2b1c0c", r: 9 },
+  jasscoach: { bg: "#184a5f", ink: "#f6f3ea", soft: "#c5d6dc", accent: "#f3d48f", bezel: "#0c1c22", r: 12 },
+};
+
+export function theme(slug: string): CSSProperties {
+  const t = THEMES[slug];
+  if (!t) throw new Error(`No theme for ${slug}`);
+  return {
+    "--bg": t.bg, "--ink": t.ink, "--soft": t.soft, "--accent": t.accent, "--bezel": t.bezel,
+    "--screen-r": `${t.r}% / ${(t.r * 0.46).toFixed(2)}%`,
+  } as CSSProperties;
+}
