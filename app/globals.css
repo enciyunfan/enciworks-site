@@ -120,6 +120,12 @@ table { width: 100%; border-collapse: collapse; margin-bottom: 1rem; }
 th, td { text-align: left; vertical-align: top; padding: 0.8rem 1rem 0.8rem 0; border-bottom: 1px solid var(--rule); }
 thead th { font-size: 0.9375rem; font-weight: 500; color: var(--quiet); padding-top: 0; }
 tbody th { font-weight: 640; width: 45%; }
+/* Five columns only fit a small phone with tighter gaps. */
+@media (max-width: 30rem) {
+  table:has(tr > :nth-child(5)) { font-size: 0.9375rem; }
+  table:has(tr > :nth-child(5)) :is(th, td) { padding-right: 0.5rem; }
+  table:has(tr > :nth-child(5)) tr > :last-child { padding-right: 0; }
+}
 tbody th span { display: block; font-weight: 400; color: var(--quiet); }
 .plans { display: grid; gap: 2rem 2.5rem; align-items: start; }
 .plans > div { display: grid; gap: 0.75rem; }

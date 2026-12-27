@@ -5,7 +5,7 @@ export const product: Record<string, ProductCopy> = {
     title: "Harmony Hub remote for iPhone & iPad, no cloud — Keypane",
     description: "Keypane controls a Harmony Hub over your own Wi-Fi on port 8088, without an account or the cloud. One hub, all activities and All Off are free.",
     h1: "Your Harmony Hub, controlled over your own Wi-Fi",
-    lead: "Keypane sends commands straight to the hub on your network. It keeps working when your internet connection or the manufacturer’s cloud is down.",
+    lead: "Keypane sends commands straight to the hub on your network. They don’t pass through the manufacturer’s cloud, and you need no account.",
     heroAlt: "Keypane on iPhone: the activities Watch TV and Movie Night, a round direction pad with OK, volume keys and playback keys.",
     demoNote: "Screens show the built-in Demo Living Room with simulated devices.",
     features: [
@@ -41,7 +41,7 @@ export const product: Record<string, ProductCopy> = {
     privacy: "Keypane sends no data to us. The hub’s reply contains the email address of the Harmony account; Keypane discards it while reading and never stores it.",
     faqTitle: "Questions",
     faq: [
-      { q: "Does it work without internet?", a: "Yes, as long as your Wi-Fi is running. Commands go from the iPhone or iPad to the hub inside your home network." },
+      { q: "Does it work without internet?", a: "Keypane itself only needs your Wi-Fi. Commands go from the iPhone or iPad to the hub inside your home network. The hub is another matter: during the Logitech outage in December 2026, some owners reported hubs that reacted late or not at all." },
       { q: "Do I need to sign in to a Harmony account?", a: "No. Keypane has no sign-in. The hub must have been set up once with the manufacturer’s tool." },
       { q: "Do I have to enable XMPP?", a: "No. Keypane uses port 8088, not the older XMPP interface on port 5222." },
       { q: "My hub is on a separate VLAN. Does that work?", a: "Yes. Enter the hub’s local IP address and allow TCP port 8088 between the two segments in your router." },
@@ -52,7 +52,7 @@ export const product: Record<string, ProductCopy> = {
     title: "Harmony Hub ohne Cloud steuern: iPhone und iPad — Keypane",
     description: "Keypane steuert einen Harmony Hub im eigenen WLAN über Port 8088, ohne Konto und ohne Cloud. Ein Hub, alle Aktivitäten und „Alles aus“ sind kostenlos.",
     h1: "Ihr Harmony Hub, gesteuert über das eigene WLAN",
-    lead: "Keypane schickt Befehle direkt an den Hub in Ihrem Netz. Das klappt auch, wenn das Internet oder die Cloud des Herstellers ausfällt.",
+    lead: "Keypane schickt Befehle direkt an den Hub in Ihrem Netz. Sie laufen nicht über die Cloud des Herstellers, und Sie brauchen kein Konto.",
     heroAlt: "Keypane auf dem iPhone: Aktivitäten zum Fernsehen und für den Filmabend, ein runder Tastenring mit OK, Lautstärke- und Wiedergabetasten.",
     demoNote: "Die Bilder zeigen das eingebaute Demo-Wohnzimmer mit simulierten Geräten.",
     features: [
@@ -88,7 +88,7 @@ export const product: Record<string, ProductCopy> = {
     privacy: "Keypane sendet uns keine Daten. Die Antwort des Hubs enthält die E-Mail-Adresse des Harmony-Kontos. Keypane verwirft sie beim Einlesen und speichert sie nie.",
     faqTitle: "Fragen",
     faq: [
-      { q: "Funktioniert es ohne Internet?", a: "Ja, solange Ihr WLAN läuft. Befehle gehen innerhalb des Heimnetzes vom iPhone oder iPad zum Hub." },
+      { q: "Funktioniert es ohne Internet?", a: "Keypane selbst braucht nur Ihr WLAN. Befehle gehen innerhalb des Heimnetzes vom iPhone oder iPad zum Hub. Beim Hub ist das nicht sicher: Während des Logitech-Ausfalls im Dezember 2026 berichteten manche, dass ihr Hub verspätet oder gar nicht reagierte." },
       { q: "Muss ich mich bei einem Harmony-Konto anmelden?", a: "Nein, Keypane kennt keine Anmeldung. Der Hub muss einmal mit dem Werkzeug des Herstellers eingerichtet worden sein." },
       { q: "Muss ich XMPP einschalten?", a: "Nein. Keypane nutzt Port 8088, nicht die ältere XMPP-Schnittstelle auf Port 5222." },
       { q: "Mein Hub steht in einem eigenen VLAN. Geht das?", a: "Ja. Geben Sie die lokale IP-Adresse des Hubs ein und erlauben Sie im Router TCP-Port 8088 zwischen den beiden Segmenten." },
@@ -99,7 +99,7 @@ export const product: Record<string, ProductCopy> = {
     title: "Harmony Hub sans cloud sur iPhone et iPad — Keypane",
     description: "Keypane pilote un Harmony Hub par votre Wi-Fi, sur le port 8088, sans compte ni cloud. Un hub, toutes les activités et « Tout éteindre » sont gratuits.",
     h1: "Votre Harmony Hub, piloté par votre propre Wi-Fi",
-    lead: "Keypane envoie les commandes directement au hub de votre réseau. L’app continue de fonctionner quand Internet ou le cloud du fabricant est en panne.",
+    lead: "Keypane envoie les commandes directement au hub de votre réseau. Elles ne passent pas par le cloud du fabricant, et aucun compte n’est nécessaire.",
     heroAlt: "Keypane sur iPhone : les activités pour la télévision et la soirée film, un pavé directionnel rond avec OK, les touches de volume et de lecture.",
     demoNote: "Les images montrent le salon de démo intégré, avec des appareils simulés.",
     features: [
@@ -135,7 +135,7 @@ export const product: Record<string, ProductCopy> = {
     privacy: "Keypane ne nous envoie aucune donnée. La réponse du hub contient l’adresse e-mail du compte Harmony ; Keypane l’écarte à la lecture et ne l’enregistre jamais.",
     faqTitle: "Questions",
     faq: [
-      { q: "Est-ce que ça marche sans Internet ?", a: "Oui, tant que votre Wi-Fi fonctionne. Les commandes vont de l’iPhone ou de l’iPad au hub à l’intérieur de votre réseau." },
+      { q: "Est-ce que ça marche sans Internet ?", a: "Keypane n’a besoin que de votre Wi-Fi. Les commandes vont de l’iPhone ou de l’iPad au hub à l’intérieur de votre réseau. Pour le hub, c’est moins sûr : pendant la panne de Logitech en décembre 2026, certains utilisateurs ont signalé un hub lent ou sans réaction." },
       { q: "Faut-il se connecter à un compte Harmony ?", a: "Non, Keypane n’a pas de connexion. Le hub doit avoir été configuré une fois avec l’outil du fabricant." },
       { q: "Faut-il activer XMPP ?", a: "Non. Keypane utilise le port 8088, pas l’ancienne interface XMPP du port 5222." },
       { q: "Mon hub est sur un VLAN séparé. Est-ce possible ?", a: "Oui. Saisissez l’adresse IP locale du hub et autorisez le port TCP 8088 entre les deux segments dans votre routeur." },
@@ -146,7 +146,7 @@ export const product: Record<string, ProductCopy> = {
     title: "Harmony Hub zonder cloud op iPhone en iPad — Keypane",
     description: "Keypane bedient een Harmony Hub via je eigen wifi op poort 8088, zonder account of cloud. Eén hub, alle activiteiten en ‘Alles uit’ zijn gratis.",
     h1: "Je Harmony Hub, bediend via je eigen wifi",
-    lead: "Keypane stuurt opdrachten rechtstreeks naar de hub in je netwerk. Dat blijft werken als internet of de cloud van de fabrikant uitvalt.",
+    lead: "Keypane stuurt opdrachten rechtstreeks naar de hub in je netwerk. Ze lopen niet via de cloud van de fabrikant en je hebt geen account nodig.",
     heroAlt: "Keypane op de iPhone: activiteiten voor tv en filmavond, een ronde navigatiering met OK, volumetoetsen en afspeeltoetsen.",
     demoNote: "De beelden tonen de ingebouwde demowoonkamer met gesimuleerde apparaten.",
     features: [
@@ -182,7 +182,7 @@ export const product: Record<string, ProductCopy> = {
     privacy: "Keypane stuurt ons geen gegevens. Het antwoord van de hub bevat het e-mailadres van het Harmony-account. Keypane gooit dat weg tijdens het inlezen en bewaart het nooit.",
     faqTitle: "Vragen",
     faq: [
-      { q: "Werkt het zonder internet?", a: "Ja, zolang je wifi werkt. Opdrachten gaan binnen je thuisnetwerk van de iPhone of iPad naar de hub." },
+      { q: "Werkt het zonder internet?", a: "Keypane zelf heeft alleen je wifi nodig. Opdrachten gaan binnen je thuisnetwerk van de iPhone of iPad naar de hub. Voor de hub is dat minder zeker: tijdens de storing bij Logitech in december 2026 meldden sommige gebruikers dat hun hub traag of helemaal niet reageerde." },
       { q: "Moet ik inloggen met een Harmony-account?", a: "Nee, Keypane heeft geen login. De hub moet wel één keer zijn ingesteld met het hulpprogramma van de fabrikant." },
       { q: "Moet ik XMPP inschakelen?", a: "Nee. Keypane gebruikt poort 8088, niet de oudere XMPP-interface op poort 5222." },
       { q: "Mijn hub staat in een apart VLAN. Kan dat?", a: "Ja. Vul het lokale IP-adres van de hub in en sta in je router TCP-poort 8088 toe tussen de twee segmenten." },
@@ -193,7 +193,7 @@ export const product: Record<string, ProductCopy> = {
     title: "Harmony Hub senza cloud su iPhone e iPad — Keypane",
     description: "Keypane comanda un Harmony Hub dal tuo Wi-Fi sulla porta 8088, senza account né cloud. Un hub, tutte le attività e “Spegni tutto” sono gratis.",
     h1: "Il tuo Harmony Hub, comandato dal tuo Wi-Fi",
-    lead: "Keypane invia i comandi direttamente all’hub nella tua rete. Continua a funzionare anche quando manca Internet o il cloud del produttore non risponde.",
+    lead: "Keypane invia i comandi direttamente all’hub nella tua rete. I comandi non passano dal cloud del produttore e non serve un account.",
     heroAlt: "Keypane su iPhone: attività per la TV e la serata film, un anello direzionale con OK, tasti del volume e di riproduzione.",
     demoNote: "Le immagini mostrano il soggiorno demo integrato, con dispositivi simulati.",
     features: [
@@ -229,7 +229,7 @@ export const product: Record<string, ProductCopy> = {
     privacy: "Keypane non ci invia alcun dato. La risposta dell’hub contiene l’indirizzo email dell’account Harmony; Keypane lo scarta durante la lettura e non lo salva mai.",
     faqTitle: "Domande",
     faq: [
-      { q: "Funziona senza Internet?", a: "Sì, finché il tuo Wi-Fi è attivo. I comandi vanno dall’iPhone o iPad all’hub dentro la rete di casa." },
+      { q: "Funziona senza Internet?", a: "A Keypane basta il tuo Wi-Fi. I comandi vanno dall’iPhone o iPad all’hub dentro la rete di casa. Per l’hub è meno certo: durante il guasto di Logitech del dicembre 2026 alcuni utenti hanno segnalato hub lenti o che non rispondevano." },
       { q: "Devo accedere a un account Harmony?", a: "No, Keypane non prevede accessi. L’hub deve essere stato configurato una volta con lo strumento del produttore." },
       { q: "Devo attivare XMPP?", a: "No. Keypane usa la porta 8088, non la vecchia interfaccia XMPP sulla porta 5222." },
       { q: "Il mio hub è in una VLAN separata. Funziona?", a: "Sì. Inserisci l’indirizzo IP locale dell’hub e consenti nel router la porta TCP 8088 tra i due segmenti." },
@@ -240,7 +240,7 @@ export const product: Record<string, ProductCopy> = {
     title: "Harmony Hub sin la nube en iPhone y iPad — Keypane",
     description: "Keypane controla un Harmony Hub por tu propia wifi, en el puerto 8088, sin cuenta ni nube. Un hub, todas las actividades y “Apagar todo” son gratis.",
     h1: "Tu Harmony Hub, controlado por tu propia wifi",
-    lead: "Keypane envía las órdenes directamente al hub de tu red. Sigue funcionando cuando fallan Internet o la nube del fabricante.",
+    lead: "Keypane envía las órdenes directamente al hub de tu red. No pasan por la nube del fabricante y no necesitas una cuenta.",
     heroAlt: "Keypane en iPhone: actividades para ver la tele y para la noche de cine, una cruceta redonda con OK, botones de volumen y de reproducción.",
     demoNote: "Las imágenes muestran el salón demo integrado, con dispositivos simulados.",
     features: [
@@ -276,7 +276,7 @@ export const product: Record<string, ProductCopy> = {
     privacy: "Keypane no nos envía ningún dato. La respuesta del hub incluye el correo de la cuenta Harmony; Keypane lo descarta al leerla y nunca lo guarda.",
     faqTitle: "Preguntas",
     faq: [
-      { q: "¿Funciona sin Internet?", a: "Sí, mientras tu wifi funcione. Las órdenes van del iPhone o iPad al hub dentro de tu red doméstica." },
+      { q: "¿Funciona sin Internet?", a: "Keypane solo necesita tu wifi. Las órdenes van del iPhone o iPad al hub dentro de tu red doméstica. En el caso del hub es menos seguro: durante la caída de Logitech en diciembre de 2026, algunos usuarios contaron que su hub respondía tarde o no respondía." },
       { q: "¿Tengo que iniciar sesión en una cuenta Harmony?", a: "No, Keypane no tiene inicio de sesión. El hub debe haberse configurado una vez con la herramienta del fabricante." },
       { q: "¿Tengo que activar XMPP?", a: "No. Keypane usa el puerto 8088, no la antigua interfaz XMPP del puerto 5222." },
       { q: "Mi hub está en una VLAN separada. ¿Funciona?", a: "Sí. Escribe la dirección IP local del hub y permite el puerto TCP 8088 entre los dos segmentos en tu router." },

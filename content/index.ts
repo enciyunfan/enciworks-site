@@ -4,6 +4,8 @@ import { product as amizu } from "./amizu-product";
 import * as beloteclaire from "./beloteclaire";
 import * as evenheadLegal from "./evenhead";
 import { product as evenhead } from "./evenhead-product";
+import { harmonyStatus } from "./guide-harmony-status";
+import { hexagonCount } from "./guide-hexagons";
 import { discardGuide, harmonyHub, supportedInverters, videoCsv } from "./guides";
 import * as hoopproof from "./hoopproof";
 import * as jasscoach from "./jasscoach";
@@ -35,9 +37,10 @@ export const content: Record<string, AppContent> = {
     guides: { "supported-inverters": { published: GUIDES_PUBLISHED, updated: UPDATED, copy: supportedInverters } },
   },
   keypane: {
-    product: { updated: UPDATED, copy: keypane, wide: "ipad-04", phones: ["iphone-03", "iphone-02"] },
+    product: { updated: NEW_APPS, copy: keypane, wide: "ipad-04", phones: ["iphone-03", "iphone-02"] },
     ...legal(keypaneLegal, "2026-12-16"),
-    guides: { "harmony-hub-local-control": { published: GUIDES_PUBLISHED, updated: UPDATED, copy: harmonyHub } },
+    guides: { "harmony-hub-local-control": { published: GUIDES_PUBLISHED, updated: UPDATED, copy: harmonyHub },
+      "harmony-hub-after-discontinuation": { published: NEW_APPS, updated: NEW_APPS, copy: harmonyStatus } },
   },
   pegcraft: {
     product: { updated: UPDATED, copy: pegcraft.product, wide: "ipad-02", phones: ["iphone-03", "iphone-04"] },
@@ -71,6 +74,7 @@ export const content: Record<string, AppContent> = {
   paperhex: {
     product: { updated: NEW_APPS, copy: paperhex.product, wide: "ipad-04", phones: ["iphone-03", "iphone-02"] },
     ...legal(paperhex, undefined, NEW_APPS),
+    guides: { "how-many-hexagons-for-a-quilt": { published: NEW_APPS, updated: NEW_APPS, copy: hexagonCount } },
   },
   kimariji: {
     product: { updated: NEW_APPS, copy: kimariji.product, wide: "ipad-06", phones: ["iphone-02", "iphone-04"], showEnd: ["iphone-02", "iphone-04"] },

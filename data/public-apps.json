@@ -86,7 +86,7 @@
         "es": "Keypane: mando local para hub"
       },
       "romanName": null,
-      "oneLiner": "A local Wi-Fi remote for Harmony Hub that keeps working when the internet or the cloud is down.",
+      "oneLiner": "A Wi-Fi remote for Harmony Hub that sends commands straight to the hub, without an account or the cloud.",
       "storeUrl": "https://apps.apple.com/app/id6847902021",
       "version": "1.0.1",
       "minIOS": "18.0",
