@@ -1,7 +1,7 @@
 import { content } from "@/content";
 import { home } from "@/content/site";
 import type { Block } from "@/content/types";
-import { apps, checkedAt, developer, fullShortName, LANG_NAMES, ORIGIN, osVersion, price, type App } from "./data";
+import { apps, checkedAt, developer, fullShortName, LANG_NAMES, ORIGIN, osVersion, price, storeName, type App } from "./data";
 import { guidePath, pricingLine, productPath } from "./pages";
 
 /* Plain-text summaries built from the same English texts as the pages. */
@@ -11,7 +11,7 @@ const table = (head: string[], rows: string[][]) =>
   [head, head.map(() => "---"), ...rows].map((r) => `| ${r.map((c) => c.replaceAll("|", "\\|")).join(" | ")} |`).join("\n");
 const cost = (app: App) => pricingLine(app, "en") ?? "Free, with no in-app purchases.";
 const store = (app: App) => app.storeUrl ? `App Store: ${app.storeUrl}` : "Not released yet, coming to the App Store.";
-const languages = (app: App) => app.siteLangs.map((l) => LANG_NAMES[l]).join(", ");
+const languages = (app: App) => app.appLangs.map((l) => LANG_NAMES[l]).join(", ");
 const guides = (app: App) => Object.entries(content[app.slug].guides ?? {}).map(([slug, g]) => ({ slug, ...g, en: g.copy.en }));
 const intro = `# ${developer.siteName}
 
@@ -45,7 +45,7 @@ function full(app: App): string {
   return [
     `## ${fullShortName(app)}`,
     list([
-      `Page: ${url(productPath(app, "en"))}`, store(app), `Name in the App Store: ${app.names.en}`,
+      `Page: ${url(productPath(app, "en"))}`, store(app), `Name in the App Store: ${storeName(app, "en")}`,
       `Devices: ${app.devices.join(", ")} with iOS or iPadOS ${osVersion(app)} or later`, `Languages: ${languages(app)}`,
       `Privacy policy: ${url(`/${app.slug}/privacy/#en`)}`, `Support: ${url(`/${app.slug}/support/#en`)}`,
     ]),

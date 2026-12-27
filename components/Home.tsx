@@ -12,7 +12,9 @@ function facts(app: App) {
 function Panel({ app, eager }: { app: App; eager: boolean }) {
   const icon = image(`${app.slug}/icon.webp`);
   const screen = image(`${app.slug}/en/iphone-01.webp`);
-  const name = fullShortName(app);
+  // "Kimariji Keiko (決まり字稽古)": the name in the other language stays on one line.
+  const [first, other] = fullShortName(app).split(/ (?=\()/);
+  const name = other ? <>{first} <span className="keep">{other}</span></> : first;
   const line = facts(app);
   return (
     <li className="panel" style={theme(app.slug)}>
@@ -29,7 +31,7 @@ function Panel({ app, eager }: { app: App; eager: boolean }) {
 
 export function Home() {
   const live = apps.filter((a) => a.status === "live");
-  const coming = apps.filter((a) => a.status === "in_review");
+  const coming = apps.filter((a) => a.status !== "live");
   return (
     <div className="home">
       <div className="intro">

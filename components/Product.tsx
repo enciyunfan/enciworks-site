@@ -47,7 +47,7 @@ export function Product({ app, lang }: { app: App; lang: string }) {
         <div className="pair">
           {phones.map((file, i) => [file, more[i]] as const).map(([file, f]) => (
             <section key={file}>
-              <div className={file === showEnd ? "peek peek-end" : file === showWhole ? "peek peek-whole" : "peek"}><img className="screen" {...shot(file)} alt={f.alt} loading="lazy" decoding="async" /></div>
+              <div className={[showEnd].flat().includes(file) ? "peek peek-end" : file === showWhole ? "peek peek-whole" : "peek"}><img className="screen" {...shot(file)} alt={f.alt} loading="lazy" decoding="async" /></div>
               <h2>{f.title}</h2>
               <p>{f.text}</p>
             </section>

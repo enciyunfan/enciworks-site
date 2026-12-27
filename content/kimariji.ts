@@ -1,0 +1,123 @@
+import { MAIL, privacyDoc, supportDoc } from "./legal-common";
+import type { LegalCopy, ProductCopy } from "./types";
+
+const ja = "決まり字稽古", en = "Kimariji Keiko";
+
+export const product: Record<string, ProductCopy> = {
+  ja: {
+    title: "競技かるたの決まり字をひとりで練習 — 決まり字稽古",
+    description: "読まれた札で変わっていく決まり字を、iPhoneとiPadでひとりで稽古。一首ごとに、いま何字で決まる札だったかが分かります。",
+    h1: "変わっていく決まり字を、ひとりで稽古する",
+    lead: "上の句を聞いて、札を取る。そのたびに、いま何字で決まる札だったかをお見せします。競技かるたの百人一首を、相手がいない日にも練習できます。",
+    heroAlt: "iPhoneの決まり字稽古。畳の上に下の句の札が六枚並び、赤い帯に「うかりける」と「いまは「う」で決まる札でした。」と表示されている。",
+    demoNote: "画面の札と記録は見本です。",
+    pricing: "毎日の稽古は無料。買い切り版は一度だけのお支払いです。",
+    features: [
+      { title: "百枚の札が、稽古帳になる", text: "最近よく取れている札ほど、墨が濃くなります。まだ場に出ていない札は裏返しのままなので、どこを稽古すればよいかが一目で分かります。", alt: "iPadの稽古帳。百枚の札が並び、墨の濃い札、薄い札、裏返しの札がある。下に「今週は十三回、百四十六首。」と書かれている。" },
+      { title: "読まれた札で、決まり字は短くなる", text: "「こころに」は、「こころあ」がもう読まれていれば、もっと早く決まります。もとの決まり字と、いまの決まり字を並べて示します。", alt: "二十枚の札と、「こころにも」の文字。「「こころに」は、いま「こ」で決まります。」と表示されている。" },
+      { title: "似た札を、耳で聞き分ける", text: "「おおえ」「おおけ」「おおこ」のように出だしが同じ歌を並べ、どの音で分かれるかを確かめます。そのあと六題で試せます。", alt: "「おおえやま」「おおけなく」「おおことの」を並べた聞き分けの画面。三字めの音に金の結び目がついている。" },
+    ],
+    priceTitle: "無料で使える範囲と買い切り版",
+    priceIntro: "買い切り版のお支払いは一度だけで、月額料金はありません。価格は公開時にApp Storeでご確認いただけます。",
+    freeTitle: "無料",
+    free: ["今日の稽古（二十首、一日一回）", "十七枚の稽古（回数制限なし）", "聞き分け一組（はるす・はるの）", "稽古帳"],
+    paidTitle: "買い切り版",
+    paid: ["今日の稽古を何度でも", "終盤から（十二枚、二十枚、三十枚）", "実戦の並び", "聞き分けのすべての組"],
+    priceNote: "価格は国や地域で異なり、App Storeの表示が優先します。ファミリー共有には対応していません。",
+    limitsTitle: "決まり字稽古にできないこと",
+    limits: [
+      "アプリの表示は日本語だけです。",
+      "ひとりで稽古するためのアプリで、ほかの人との対戦はできません。",
+      "「実戦の並び」の五十枚は、iPadと開いたiPhone Duoだけで使えます。iPhoneは縦向きで二十五枚、小さな機種では使えません。",
+      "ワイヤレスのイヤホンは音が遅れるため、取りの早さは比べられません。",
+    ],
+    privacyTitle: "プライバシー",
+    privacy: "決まり字稽古が開発者にデータを送ることはなく、マイクも使いません。稽古の記録は端末の中だけにあります。",
+    faqTitle: "よくある質問",
+    faq: [
+      { q: "決まり字とは何ですか？", a: "上の句のうち、そこまで聞けばどの歌か分かる最初の数文字のことです。似た歌がすでに読まれていると、短くなることがあります。" },
+      { q: "初心者でも使えますか？", a: "百人一首の歌をいくつか覚えている方なら使えます。十七枚の稽古と、一組の聞き分けから始められます。" },
+      { q: "音を出せない場所でも稽古できますか？", a: "はい。設定で、読みを聞く代わりに文字を目で追う稽古に切り替えられます。" },
+      { q: "インターネットは必要ですか？", a: "ダウンロードと購入のときだけ必要です。稽古は通信なしでできます。" },
+    ],
+  },
+  en: {
+    title: "Solo competitive karuta practice for iPhone and iPad — Kimariji Keiko",
+    description: "Practice competitive karuta alone with the hundred poems. After every card you see how many syllables were enough to know it. The app is in Japanese.",
+    h1: "Practice the deciding syllables of the hundred poems",
+    lead: "Kimariji Keiko is solo practice for competitive karuta. You hear a poem begin and take its card. The app then shows how many syllables were enough to know it at that moment.",
+    heroAlt: "Kimariji Keiko on iPhone: six cards on tatami, and on a red band the opening “u-ka-ri-ke-ru” with a note in Japanese that the first syllable was enough.",
+    demoNote: "Screens show sample cards and records. The app itself is in Japanese only.",
+    pricing: "Free for daily practice. The full version is a one-time purchase.",
+    features: [
+      { title: "A notebook made of a hundred cards", text: "The better you have taken a card lately, the darker its ink. Cards that have not come up yet stay face down, so you can see at a glance what to work on.", alt: "The notebook on iPad: all hundred cards in a grid, some with dark ink, some pale and some face down." },
+      { title: "Deciding syllables get shorter during a game", text: "A poem that normally needs four syllables may need only one after similar poems have been read. The app shows both, the original length and the one that counts now.", alt: "Twenty cards on tatami. The poem “kokoroni” usually needs four syllables and is now decided by the first." },
+      { title: "Tell similar openings apart", text: "Poems that begin alike are lined up so you can hear where they part. Then try six questions.", alt: "Three openings, “ooe”, “ooke” and “ooko”, lined up with a gold knot at the third syllable, where they differ." },
+    ],
+    priceTitle: "What is free, what the full version adds",
+    priceIntro: "The full version is a one-time purchase. There is no subscription. The price will be shown in the App Store.",
+    freeTitle: "Free",
+    free: ["Today’s practice: twenty poems, once a day", "Practice with seventeen cards, without a limit", "One listening set", "The notebook"],
+    paidTitle: "Full version",
+    paid: ["Today’s practice as often as you like", "Endings with twelve, twenty or thirty cards", "The layout of a real match", "All listening sets"],
+    priceNote: "Prices differ by country, and the App Store price applies. Family Sharing is not available.",
+    limitsTitle: "What Kimariji Keiko does not do",
+    limits: [
+      "It is not translated. The app is in Japanese only, and you need to read hiragana.",
+      "It is for practicing alone. You cannot play against other people.",
+      "The match layout has fifty cards only on iPad and on an open iPhone Duo. On iPhone it has twenty-five in portrait, and it is not available on small models.",
+      "Wireless earphones delay the sound, so the speed of your hand cannot be compared.",
+    ],
+    privacyTitle: "Privacy",
+    privacy: "Kimariji Keiko sends no data to us and does not use the microphone. Your practice records stay on your device.",
+    faqTitle: "Questions",
+    faq: [
+      { q: "What is a kimariji?", a: "The first syllables of a poem that are enough to tell it from all the others. It can get shorter during a game, once similar poems have been read." },
+      { q: "What is competitive karuta?", a: "A Japanese game in which a reader recites one of a hundred classical poems and the players race to take the card with its second half." },
+      { q: "Can I practice without sound?", a: "Yes. In the settings you can switch from listening to following the syllables with your eyes." },
+      { q: "Does it need the Internet?", a: "Only for the download and the purchase." },
+    ],
+  },
+};
+
+export const privacy: Record<string, LegalCopy> = {
+  ja: privacyDoc("ja", { app: ja, paid: "買い切り版", dated: false,
+    onDevice: ["稽古の記録、稽古帳、設定は、お使いのiPhoneやiPadの中にだけ保存されます。"],
+    permissions: [{ h: "使用する権限", p: ["決まり字稽古がシステムの権限を求めることはありません。マイクは使いません。"] }],
+    leaves: ["端末のバックアップを除き、稽古の記録が端末の外に出ることはありません。"],
+    del: ["「設定」の「記録を消す」で、直前の一回、またはすべての記録を消せます。アプリを削除すると、アプリ内のデータはすべて削除されます。端末のバックアップは残ります。"],
+  }),
+  en: privacyDoc("en", { app: en, paid: "the full version", dated: false,
+    onDevice: ["Your practice records, the notebook and your settings are stored only on your iPhone or iPad."],
+    permissions: [{ h: "Permissions", p: ["Kimariji Keiko does not ask for any system permissions. It does not use the microphone."] }],
+    leaves: ["Apart from a backup of your device, your practice records never leave it."],
+    del: ["In the settings (設定), choose “記録を消す” to erase the last session or all practice records. Deleting the app removes everything stored in it. Copies in your device backup are not affected."],
+  }),
+};
+
+export const support: Record<string, LegalCopy> = {
+  ja: supportDoc("ja", { app: ja,
+    intro: `お問い合わせは ${MAIL} まで。端末の機種、iOSのバージョン、アプリのバージョン、起きたことを書いてお送りください。音のことでしたら、お使いのイヤホンやスピーカーもお知らせください。`,
+    topics: [
+      { h: "読みが聞こえないとき", p: ["端末の音量と、イヤホンの接続を確かめてください。音を出せない場所では、「設定」の「声を聞いて取る」に触れると「目で見て取る」に切り替わります。"] },
+      { h: "取りが遅く記録されるとき", p: ["ワイヤレスのイヤホンやスピーカーでは音が遅れて届きます。早さを確かめたいときは、端末のスピーカーか有線のイヤホンをお使いください。"] },
+      { h: "五十枚で稽古できないとき", p: ["五十枚の並びは、iPadと開いたiPhone Duoで使えます。iPhoneでは縦向きで二十五枚です。小さな機種では、札が小さくなりすぎるため使えません。"] },
+      { h: "無料で使える範囲", p: ["今日の稽古（一日一回）、十七枚の稽古、聞き分け一組、稽古帳は無料です。買い切り版では、残りの稽古がすべて使えます。月額ではありません。"] },
+    ],
+    restore: { where: "「設定」の「このアプリについて」", label: "購入を復元", paid: "買い切り版", family: false },
+    newDevice: ["新しい端末で「購入を復元」を使ってください。稽古の記録は端末のバックアップからだけ移せます。開発者は控えを持っていません。"],
+    del: ["「設定」の「記録を消す」で消せます。消した記録は元に戻せません。アプリを削除すると、すべてのデータが消えます。"],
+  }),
+  en: supportDoc("en", { app: en,
+    intro: `Write to ${MAIL} in English or Japanese. Please include your iPhone or iPad model, the iOS version, the app version and what happened. If it is about sound, add which earphones or speaker you use.`,
+    topics: [
+      { h: "I cannot hear the reading", p: ["Check the volume and the connection of your earphones. Where you cannot play sound, tap “声を聞いて取る” (take by ear) in the settings to switch to “目で見て取る” (take by eye)."] },
+      { h: "My takes are recorded too late", p: ["Wireless earphones and speakers delay the sound. To check your speed, use the built-in speaker or wired earphones."] },
+      { h: "I cannot practice with fifty cards", p: ["Fifty cards are available on iPad and on an open iPhone Duo. On iPhone there are twenty-five in portrait. On small models the cards would be too small."] },
+      { h: "Is there an English version?", p: ["No. The app is in Japanese only."] },
+    ],
+    restore: { where: "“このアプリについて” in the settings (設定)", label: "購入を復元", paid: "The full version", family: false },
+    newDevice: ["Use “購入を復元” on the new device. Practice records move only with a device backup, because we do not have a copy."],
+    del: ["Choose “記録を消す” in the settings. Erased records cannot be brought back. Deleting the app deletes everything."],
+  }),
+};

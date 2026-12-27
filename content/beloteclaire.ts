@@ -1,0 +1,120 @@
+import { MAIL, privacyDoc, supportDoc } from "./legal-common";
+import type { LegalCopy, ProductCopy } from "./types";
+
+const app = "Belote Claire";
+
+export const product: Record<string, ProductCopy> = {
+  fr: {
+    title: "Apprendre à prendre ou passer à la belote — Belote Claire",
+    description: "Prendre ou passer ? Répondez, puis comparez les deux choix sur cent donnes simulées. Belote classique sur iPhone et iPad, hors ligne et sans publicité.",
+    h1: "Prendre ou passer : voyez ce que votre choix rapporte",
+    lead: "Belote Claire vous montre une main et la retourne. Vous répondez, puis l’app joue la même main dans cent donnes et compare ce que rapportent les deux choix.",
+    heroAlt: "Belote Claire sur iPhone : cinq cartes en main, la dame de pique retournée et les deux réponses « Je passe » et « Je prends ».",
+    pricing: "Gratuit pour jouer et pour une analyse par jour. La version complète s’achète une seule fois.",
+    features: [
+      { title: "Ouvrez n’importe laquelle des cent donnes", text: "Derrière chaque résultat, il y a des donnes que vous pouvez regarder. Les quatre mains sont ouvertes, vous voyez qui prend et vous pouvez jouer la donne vous-même.", alt: "La donne 50 sur 100 sur iPad, les quatre mains ouvertes. Nord prend à pique et réussit, 76 points pour vous." },
+      { title: "L’écart en points, pas en théorie", text: "Vous voyez combien chaque choix rapporte en moyenne, combien de fois il réussit et combien de fois il chute. Sous dix points d’écart, l’app ne tranche pas.", alt: "Le résultat d’une main : « Passer rapporte plus. » Je passe donne 51 points, je prends à pique donne moins 1, avec 65 réussites et 35 chutes." },
+      { title: "La règle de cinq, à appliquer à table", text: "Comptez 3 pour le valet d’atout, 2 pour le neuf et 1 pour chaque autre atout ou as d’une autre couleur. À cinq, prenez. L’app vous dit aussi quand la règle se trompe.", alt: "La règle de cinq : valet d’atout 3, neuf d’atout 2, autre atout 1, as d’une autre couleur 1. « À 5, prenez. »" },
+    ],
+    priceTitle: "Ce qui est gratuit, ce qu’ajoute la version complète",
+    priceIntro: "La version complète s’achète une seule fois. Il n’y a pas d’abonnement. Le prix sera indiqué dans l’App Store.",
+    freeTitle: "Gratuit",
+    free: ["La table, sans limite ni publicité", "La règle de cinq", "Les séries 1 et 2", "Une analyse complète par jour"],
+    paidTitle: "Version complète",
+    paid: ["Vos mains et vos donnes, sans limite", "Les séries 3 à 7, puis des mains neuves", "Votre tendance : prudent ou audacieux", "La même donne, à la place d’un autre"],
+    priceNote: "Les prix varient selon le pays ; celui de l’App Store fait foi. Le partage familial n’est pas disponible.",
+    limitsTitle: "Ce qui n’est pas inclus",
+    limits: [
+      "Il n’y a que la belote classique : ni coinche, ni sans-atout, ni tout-atout, ni tierces.",
+      "Les résultats sont des estimations sur des donnes tirées au hasard. La règle de cinq se trompe parfois.",
+      "L’app est uniquement en français.",
+      "On ne peut pas jouer en ligne contre d’autres personnes.",
+    ],
+    privacyTitle: "Confidentialité",
+    privacy: "Belote Claire ne nous envoie aucune donnée et ne demande aucune autorisation. Vos mains et vos parties restent sur votre appareil.",
+    faqTitle: "Questions",
+    faq: [
+      { q: "Les joueurs virtuels voient-ils mes cartes ?", a: "Non. À la table, chacun ne voit que sa main et les cartes tombées, même Nord, votre partenaire." },
+      { q: "Puis-je analyser une main d’hier soir ?", a: "Oui. Dans « Ma main », entrez vos cinq cartes, la retourne et la position du donneur." },
+      { q: "En combien de points se joue une partie ?", a: "En une donne, en 501 ou en 1000 points. Une donne compte 162 points avec le dix de der, 252 en cas de capot." },
+      { q: "Faut-il Internet ?", a: "Non, seulement pour le téléchargement et l’achat." },
+    ],
+  },
+  en: {
+    title: "Learn when to take or pass in French Belote — Belote Claire",
+    description: "Take or pass? Give your answer, then compare both choices over a hundred simulated deals. Classic Belote for iPhone and iPad, offline. The app is in French.",
+    h1: "Take or pass: see what your choice is worth",
+    lead: "Belote Claire shows you a hand and the turned-up card. You answer, and the app plays the same hand in a hundred deals to compare what both choices bring in.",
+    heroAlt: "Belote Claire on iPhone: five cards in your hand, the queen of spades turned up, and the two answers “Je passe” (I pass) and “Je prends” (I take).",
+    demoNote: "The app itself is in French only.",
+    pricing: "Free to play, with one analysis a day. The full version is a one-time purchase.",
+    features: [
+      { title: "Open any of the hundred deals", text: "Behind every result are deals you can look at. All four hands are open, you see who takes, and you can play the deal yourself.", alt: "Deal 50 of 100 on iPad with all four hands open. North takes in spades and makes it, 76 points for you." },
+      { title: "The difference in points", text: "You see what each choice brings in on average, how often it succeeds and how often it fails. If the two are less than ten points apart, the app calls it a draw.", alt: "The result for one hand: passing brings in more. Passing gives 51 points, taking in spades gives minus 1, with 65 deals made and 35 lost." },
+      { title: "A rule of five for the table", text: "Count 3 for the jack of trumps, 2 for the nine, and 1 for every other trump or ace of another suit. At five, take. The app also tells you when the rule is wrong.", alt: "The rule of five in French: jack of trumps 3, nine of trumps 2, other trump 1, ace of another suit 1. At 5, take." },
+    ],
+    priceTitle: "What is free, what the full version adds",
+    priceIntro: "The full version is a one-time purchase. There is no subscription. The price will be shown in the App Store.",
+    freeTitle: "Free",
+    free: ["The table, without limits or ads", "The rule of five", "Exercise series 1 and 2", "One complete analysis a day"],
+    paidTitle: "Full version",
+    paid: ["As many of your own hands and deals as you like", "Exercise series 3 to 7, then new hands", "Your tendency: cautious or bold", "The same deal from another player’s seat"],
+    priceNote: "Prices differ by country, and the App Store price applies. Family Sharing is not available.",
+    limitsTitle: "What is not included",
+    limits: [
+      "It has only classic Belote. There is no coinche, no sans-atout, no tout-atout and no sequences.",
+      "Results are estimates from randomly drawn deals, and the rule of five is sometimes wrong.",
+      "It is not translated. The app is in French only.",
+      "You cannot play online against other people.",
+    ],
+    privacyTitle: "Privacy",
+    privacy: "Belote Claire sends no data to us and asks for no permissions. Your hands and matches stay on your device.",
+    faqTitle: "Questions",
+    faq: [
+      { q: "Can the computer players see my cards?", a: "No. At the table each one sees only its own hand and the cards played, even North, your partner." },
+      { q: "Can I analyze a hand from last night?", a: "Yes. Under “Ma main”, enter your five cards, the turned-up card and who dealt." },
+      { q: "How long is a match?", a: "One deal, 501 points or 1000 points. A deal is worth 162 points including the last trick, or 252 if one side takes every trick." },
+      { q: "Does it need the Internet?", a: "Only for the download and the purchase." },
+    ],
+  },
+};
+
+export const privacy: Record<string, LegalCopy> = {
+  fr: privacyDoc("fr", { app, paid: "la version complète", dated: false,
+    onDevice: ["Vos mains, vos réponses, vos parties et vos réglages sont enregistrés uniquement sur votre iPhone ou iPad."],
+    leaves: ["Seulement quand vous envoyez l’image d’une main. Elle ne contient que les cartes et le résultat, et vous choisissez où elle va."],
+    del: ["Dans « Réglages », « Effacer mes données » efface tout. Supprimer l’app efface aussi tout ce qu’elle contient. Les copies dans la sauvegarde de votre appareil restent."],
+  }),
+  en: privacyDoc("en", { app, paid: "the full version", dated: false,
+    onDevice: ["Your hands, answers, matches and settings are stored only on your iPhone or iPad."],
+    leaves: ["Only when you send the picture of a hand. It contains nothing but the cards and the result, and you decide where it goes."],
+    del: ["“Effacer mes données” in the settings (Réglages) erases everything. Deleting the app also removes everything stored in it. Copies in your device backup are not affected."],
+  }),
+};
+
+export const support: Record<string, LegalCopy> = {
+  fr: supportDoc("fr", { app,
+    intro: `Écrivez à ${MAIL}. Indiquez le modèle de votre iPhone ou iPad, la version d’iOS, la version de Belote Claire et ce qui s’est passé. Si une analyse vous étonne, ajoutez les cinq cartes, la retourne et la position du donneur.`,
+    topics: [
+      { h: "D’où viennent les points affichés ?", p: ["L’app garde vos cartes et la retourne, distribue les autres cartes au hasard et joue la donne pour chaque choix. Les points sont une moyenne, indiquée avec sa marge d’erreur."] },
+      { h: "La règle de cinq et l’analyse ne sont pas d’accord", p: ["C’est normal. La règle est faite pour compter vite à table et elle se trompe parfois. L’analyse tient compte de toute la main."] },
+      { h: "Quelles règles sont appliquées ?", p: ["La belote classique : 162 points avec le dix de der, 252 pour un capot, 20 pour la belote et rebelote. Coinche, sans-atout, tout-atout et tierces ne sont pas inclus."] },
+      { h: "Ce qui est gratuit", p: ["La table, la règle de cinq, les séries 1 et 2 et une analyse complète par jour. La version complète s’achète une seule fois, sans abonnement."] },
+    ],
+    restore: { where: "« Carnet », puis « Réglages »", label: "Restaurer un achat", paid: "La version complète", family: false },
+    newDevice: ["Utilisez « Restaurer un achat » sur le nouvel appareil. Vos mains et vos parties ne suivent qu’avec une sauvegarde de l’appareil, car nous n’en avons aucune copie."],
+    del: ["Dans « Réglages », touchez « Effacer mes données ». Supprimer l’app efface tout également."],
+  }),
+  en: supportDoc("en", { app,
+    intro: `Write to ${MAIL} in English or French. Please include your iPhone or iPad model, the iOS version, the Belote Claire version and what happened. If an analysis surprises you, add the five cards, the turned-up card and who dealt.`,
+    topics: [
+      { h: "Where do the points come from?", p: ["The app keeps your cards and the turned-up card, deals the others at random and plays the deal for each choice. The points are an average, shown with its margin of error."] },
+      { h: "The rule of five and the analysis disagree", p: ["That is normal. The rule is made for counting quickly at the table and is sometimes wrong. The analysis looks at the whole hand."] },
+      { h: "Which rules apply?", p: ["Classic Belote: 162 points including the last trick, 252 for taking every trick, 20 for king and queen of trumps. Coinche, sans-atout, tout-atout and sequences are not included."] },
+      { h: "Is there an English version?", p: ["No. The app is in French only."] },
+    ],
+    restore: { where: "“Carnet”, then “Réglages”", label: "Restaurer un achat", paid: "The full version", family: false },
+    newDevice: ["Use “Restaurer un achat” on the new device. Hands and matches move only with a device backup, because we do not have a copy."],
+    del: ["In “Réglages”, tap “Effacer mes données”. Deleting the app deletes everything too."],
+  }),
+};

@@ -8,6 +8,11 @@ const THEMES: Record<string, { bg: string; ink: string; soft: string; accent: st
   split: { bg: "#0b0b0d", ink: "#ffffff", soft: "#b9b9bf", accent: "#ff5a5f", bezel: "#323238", r: 6 },
   amizu: { bg: "#d9e5ed", ink: "#16253e", soft: "#3f506a", accent: "#17507e", bezel: "#1b2b47", r: 6 },
   evenhead: { bg: "#f1e2c4", ink: "#2b1c0c", soft: "#5f4b33", accent: "#7d4300", bezel: "#2b1c0c", r: 9 },
+  hoopproof: { bg: "#eceae4", ink: "#14161c", soft: "#4d4f57", accent: "#a3264f", bezel: "#14161c", r: 6 },
+  paperhex: { bg: "#1f5a4c", ink: "#ffffff", soft: "#c9ddd6", accent: "#ffcb2f", bezel: "#10251f", r: 6 },
+  kimariji: { bg: "#8f1a20", ink: "#ffffff", soft: "#f3d3c9", accent: "#f2c25b", bezel: "#120b0a", r: 11 },
+  scopachiara: { bg: "#1d4587", ink: "#fbf4dc", soft: "#ccd7ec", accent: "#e8c766", bezel: "#0d2450", r: 9 },
+  beloteclaire: { bg: "#1b1830", ink: "#fbf0df", soft: "#c8c3d4", accent: "#ff8a75", bezel: "#3a3557", r: 9 },
   jasscoach: { bg: "#184a5f", ink: "#f6f3ea", soft: "#c5d6dc", accent: "#f3d48f", bezel: "#0c1c22", r: 12 },
 };
 

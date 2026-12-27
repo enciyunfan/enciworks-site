@@ -49,7 +49,7 @@ export interface GuideCopy {
 
 export interface AppContent {
   /** Left out until the product page is written; privacy and support can be published first. */
-  product?: { updated: string; copy: Record<string, ProductCopy>; wide: string; phones: [string, string]; showEnd?: string; showWhole?: string };
+  product?: { updated: string; copy: Record<string, ProductCopy>; wide: string; phones: [string, string]; showEnd?: string | string[]; showWhole?: string };
   /** Order of the language sections on the privacy and support pages. Default: siteLangs. */
   legalOrder?: string[];
   privacy: { effective?: string; updated: string; copy: Record<string, LegalCopy> };

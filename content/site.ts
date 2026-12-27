@@ -2,7 +2,7 @@ import { developer, otherApps } from "@/lib/data";
 import type { Block } from "./types";
 
 const MAIL = "wecwinning@gmail.com";
-export const SITE_UPDATED = "2026-12-25";
+export const SITE_UPDATED = "2026-12-27";
 
 export const home = {
   title: "Enci Works — iPhone and iPad apps that keep data on your device",
@@ -30,7 +30,7 @@ export const supportHub: { title: string; description: string; h1: string; lead:
   h1: "Support",
   lead: `Write to ${MAIL} with the app name, your device model, the iOS version, the app version and what happened.`,
   blocks: [
-    { h: "Restore a purchase", p: ["Open the app’s settings and tap “Restore Purchases”. Use the Apple Account you bought the upgrade with."] },
+    { h: "Restore a purchase", p: ["Every app with a paid upgrade has a button to restore it. The support page of the app says where to find it. Use the Apple Account you bought the upgrade with."] },
     { h: "Refunds", p: ["Apple handles billing and refunds. Request one at https://reportaproblem.apple.com. We cannot issue refunds ourselves."] },
   ],
 };
@@ -56,7 +56,7 @@ export const terms: { title: string; description: string; h1: string; blocks: Bl
   blocks: [
     { h: "The apps", p: ["Our apps are licensed under Apple’s Standard License Agreement: https://www.apple.com/legal/internet-services/itunes/dev/stdeula/", "Nothing on this page replaces that agreement or limits rights you have under the law where you live."] },
     { h: "Purchases and refunds", p: ["Apps are sold and billed by Apple. Paid upgrades listed on this site are one-time purchases, not subscriptions. Prices shown here may differ from your country’s App Store; the App Store price applies.", "To request a refund, use https://reportaproblem.apple.com. We cannot issue refunds ourselves."] },
-    { h: "What the apps are not", ul: ["Wattpane is for information only and is not a billing-grade meter. It does not send safety or outage alerts.", "Keypane depends on the local interface of your Harmony Hub. We cannot promise that the hub will keep offering it.", "SplitLap is for looking back at a session. Its 3D view and theoretical lap are illustrations, not advice on how fast to drive.", "Pegcraft and Jass Coach are card games without stakes. Their analysis is an estimate, not a promise of winning.", "Amizu checks stitch counts and connections in a chart. It does not predict the size or look of the finished piece.", "Evenhead compares the pitch at the lugs of one drumhead. It does not measure tension."] },
+    { h: "What the apps are not", ul: ["Wattpane is for information only and is not a billing-grade meter. It does not send safety or outage alerts.", "Keypane depends on the local interface of your Harmony Hub. We cannot promise that the hub will keep offering it.", "SplitLap is for looking back at a session. Its 3D view and theoretical lap are illustrations, not advice on how fast to drive.", "Pegcraft, Jass Coach, Scopa Chiara and Belote Claire are card games without stakes. Their analysis is an estimate, not a promise of winning.", "Amizu checks stitch counts and connections in a chart. It does not predict the size or look of the finished piece.", "Evenhead compares the pitch at the lugs of one drumhead. It does not measure tension.", "HoopProof estimates when the next thread change is due. It is not connected to the embroidery machine and does not watch over it.", "PaperHex calculates papers and fabric from the measurements you enter. The amounts include nothing extra for matching prints, mistakes or shrinking.", "Kimariji Keiko is for practicing alone. Its results are not official karuta records."] },
     { h: "This website", p: ["You may link to and quote these pages. App names, icons, screenshots and text belong to Enci Wang unless stated otherwise."] },
     { h: "Trademarks", p: ["Product names such as Fronius, KOSTAL, go-e, sonnen, Logitech, Harmony, GoPro and AiM belong to their owners. They are used only to describe compatibility. We are not affiliated with or endorsed by these companies.", "Apple, the Apple logo, iPhone, iPad and App Store are trademarks of Apple Inc."] },
     { h: "Contact", p: [`Enci Wang, ${MAIL}`] },

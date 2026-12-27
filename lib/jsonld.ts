@@ -1,6 +1,6 @@
 import { content } from "@/content";
 import { home } from "@/content/site";
-import { developer, image, ORIGIN, osVersion, shortName, type App } from "./data";
+import { developer, image, ORIGIN, osVersion, shortName, storeName, type App } from "./data";
 import { crumbs, productPath, type Page } from "./pages";
 import { shareImage } from "./share";
 
@@ -19,7 +19,7 @@ function software(app: App, lang: string, page: Page) {
     "@type": game ? ["VideoGame", "MobileApplication"] : "SoftwareApplication",
     "@id": `${url(productPath(app, app.defaultLang))}#app`,
     name: shortName(app, lang),
-    alternateName: app.names[lang] ?? app.names.en, // the name in the App Store
+    alternateName: storeName(app, lang), // the name in the App Store
     description: c.lead,
     url: url(page.path),
     image: url(shareImage(page).url),
@@ -27,7 +27,7 @@ function software(app: App, lang: string, page: Page) {
     applicationCategory: app.schemaApplicationCategory,
     operatingSystem: `iOS ${osVersion(app)}, iPadOS ${osVersion(app)}`,
     availableOnDevice: app.devices.join(", "),
-    inLanguage: app.siteLangs,
+    inLanguage: app.appLangs,
     featureList: c.features.map((f) => f.title),
     author,
     // The app itself is free. The one-time upgrade is described in the text, not offered as the app's price.

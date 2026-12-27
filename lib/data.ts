@@ -1,11 +1,13 @@
 import raw from "@/data/public-apps.json";
 import media from "@/data/media.json";
 
-export type Status = "live" | "in_review";
+export type Status = "live" | "in_review" | "pre_release";
 export interface App {
   slug: string;
   status: Status;
   names: Record<string, string>;
+  /** Used on pages in languages the store name does not cover. */
+  romanName: string | null;
   oneLiner: string;
   storeUrl: string | null;
   version: string | null;
@@ -14,6 +16,8 @@ export interface App {
   schemaApplicationCategory: string;
   defaultLang: string;
   siteLangs: string[];
+  /** Languages of the app itself. The website may have more. */
+  appLangs: string[];
   price: Record<string, number>;
   free: boolean;
   familySharing: boolean | null;
@@ -40,9 +44,11 @@ export function getApp(slug: string): App {
 }
 
 /** "Wattpane: Local Solar Display" -> "Wattpane" */
-const brand = (name: string) => name.split(/\s*[:：]\s*|\s+[-·]\s+/)[0];
+const brand = (name: string) => name.split(/\s*[:：]\s*|\s+[-·―]\s+/)[0];
+/** The full name in the App Store. */
+export const storeName = (app: App, lang: string) => app.names[lang] ?? app.names.en ?? app.names[app.defaultLang];
 /** The name used in that language: SplitLap in English, SPLIT in Chinese. */
-export const shortName = (app: App, lang = "en") => brand(app.names[lang] ?? app.names.en);
+export const shortName = (app: App, lang = "en") => app.names[lang] ? brand(app.names[lang]) : app.romanName ?? brand(storeName(app, lang));
 
 /** Adds the name used in other languages when it differs: "SplitLap (SPLIT)". */
 export function fullShortName(app: App) {

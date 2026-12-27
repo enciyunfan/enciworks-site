@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-25",
+  "checkedAt": "2026-12-27",
   "developer": {
     "displayName": "Enci Wang",
     "storeSellerName": "恩赐 王",
@@ -34,6 +34,7 @@
         "it": "Wattpane: Solare in casa",
         "es": "Wattpane: Solar en casa"
       },
+      "romanName": null,
       "oneLiner": "Live solar, home battery, grid and EV charger display that reads your devices over your own Wi-Fi.",
       "storeUrl": "https://apps.apple.com/app/id6847901815",
       "version": "1.0.1",
@@ -46,6 +47,13 @@
       "schemaApplicationCategory": "UtilitiesApplication",
       "defaultLang": "en",
       "siteLangs": [
+        "en",
+        "de",
+        "fr",
+        "it",
+        "es"
+      ],
+      "appLangs": [
         "en",
         "de",
         "fr",
@@ -77,6 +85,7 @@
         "it": "Keypane: telecomando locale",
         "es": "Keypane: mando local para hub"
       },
+      "romanName": null,
       "oneLiner": "A local Wi-Fi remote for Harmony Hub that keeps working when the internet or the cloud is down.",
       "storeUrl": "https://apps.apple.com/app/id6847902021",
       "version": "1.0.1",
@@ -89,6 +98,14 @@
       "schemaApplicationCategory": "UtilitiesApplication",
       "defaultLang": "en",
       "siteLangs": [
+        "en",
+        "de",
+        "fr",
+        "nl",
+        "it",
+        "es"
+      ],
+      "appLangs": [
         "en",
         "de",
         "fr",
@@ -113,6 +130,7 @@
       "names": {
         "en": "Pegcraft: Cribbage & Coach"
       },
+      "romanName": null,
       "oneLiner": "Offline cribbage with a coach that shows why one discard beats another.",
       "storeUrl": "https://apps.apple.com/app/id6847902274",
       "version": "1.0.1",
@@ -125,6 +143,9 @@
       "schemaApplicationCategory": "GameApplication",
       "defaultLang": "en",
       "siteLangs": [
+        "en"
+      ],
+      "appLangs": [
         "en"
       ],
       "price": {
@@ -142,6 +163,7 @@
         "en": "SplitLap - Track & Lap Review",
         "zh-Hans": "SPLIT · 赛道视频与圈速复盘"
       },
+      "romanName": null,
       "oneLiner": "Offline track-day review: onboard video, corner notes and lap times side by side.",
       "storeUrl": "https://apps.apple.com/app/id6848413477",
       "version": "1.1.0",
@@ -157,6 +179,10 @@
         "en",
         "zh-Hans"
       ],
+      "appLangs": [
+        "en",
+        "zh-Hans"
+      ],
       "price": {},
       "free": true,
       "familySharing": null,
@@ -168,14 +194,15 @@
     },
     {
       "slug": "amizu",
-      "status": "in_review",
+      "status": "live",
       "names": {
         "en": "Amizu: Crochet Chart Proof",
         "ja": "Amizu - かぎ針の編み図作成と検査"
       },
+      "romanName": null,
       "oneLiner": "Draw crochet charts, find skipped or double-worked stitches, and export a clean PDF.",
-      "storeUrl": null,
-      "version": null,
+      "storeUrl": "https://apps.apple.com/app/id6850709764",
+      "version": "1.0.0",
       "minIOS": "18.0",
       "devices": [
         "iPhone",
@@ -185,6 +212,10 @@
       "schemaApplicationCategory": "DesignApplication",
       "defaultLang": "en",
       "siteLangs": [
+        "en",
+        "ja"
+      ],
+      "appLangs": [
         "en",
         "ja"
       ],
@@ -198,7 +229,7 @@
     },
     {
       "slug": "evenhead",
-      "status": "in_review",
+      "status": "live",
       "names": {
         "en": "Evenhead: Drum Tuner",
         "de": "Evenhead: Drum Tuner",
@@ -212,9 +243,10 @@
         "zh-Hant": "Evenhead：爵士鼓調音",
         "zh-Hans": "Evenhead：架子鼓调音"
       },
+      "romanName": null,
       "oneLiner": "Tap beside each lug and see which ones sound higher or lower than the rest.",
-      "storeUrl": null,
-      "version": null,
+      "storeUrl": "https://apps.apple.com/app/id6850709970",
+      "version": "1.0",
       "minIOS": "17.0",
       "devices": [
         "iPhone",
@@ -224,6 +256,19 @@
       "schemaApplicationCategory": "MultimediaApplication",
       "defaultLang": "en",
       "siteLangs": [
+        "en",
+        "de",
+        "fr",
+        "es",
+        "it",
+        "pt-BR",
+        "nl",
+        "ja",
+        "ko",
+        "zh-Hant",
+        "zh-Hans"
+      ],
+      "appLangs": [
         "en",
         "de",
         "fr",
@@ -253,6 +298,7 @@
         "fr": "Jass Coach : jouer au Chibre",
         "it": "Jass Coach: impara lo Schieber"
       },
+      "romanName": null,
       "oneLiner": "Play Swiss Schieber alone and offline, and look up what every trick revealed.",
       "storeUrl": "https://apps.apple.com/app/id6850710222",
       "version": "1.0.0",
@@ -270,12 +316,174 @@
         "fr",
         "it"
       ],
+      "appLangs": [
+        "de",
+        "en",
+        "fr",
+        "it"
+      ],
       "price": {
         "CHF": 14.9
       },
       "free": false,
       "familySharing": true,
       "limitCount": 3,
+      "trademarks": []
+    },
+    {
+      "slug": "hoopproof",
+      "status": "pre_release",
+      "names": {
+        "en": "HoopProof: Embroidery Viewer"
+      },
+      "romanName": null,
+      "oneLiner": "Check that an embroidery design fits your hoop, then see when the next thread change is due.",
+      "storeUrl": null,
+      "version": null,
+      "minIOS": "18.0",
+      "devices": [
+        "iPhone",
+        "iPad",
+        "iPhone Duo"
+      ],
+      "schemaApplicationCategory": "UtilitiesApplication",
+      "defaultLang": "en",
+      "siteLangs": [
+        "en"
+      ],
+      "appLangs": [
+        "en",
+        "de"
+      ],
+      "price": {},
+      "free": false,
+      "familySharing": false,
+      "limitCount": 4,
+      "trademarks": []
+    },
+    {
+      "slug": "paperhex",
+      "status": "pre_release",
+      "names": {
+        "en": "PaperHex: EPP Quilt Designer"
+      },
+      "romanName": null,
+      "oneLiner": "Plan an EPP hexagon quilt, count the papers and fabric, and keep track of every flower you sew.",
+      "storeUrl": null,
+      "version": null,
+      "minIOS": "18.0",
+      "devices": [
+        "iPhone",
+        "iPad",
+        "iPhone Duo"
+      ],
+      "schemaApplicationCategory": "DesignApplication",
+      "defaultLang": "en",
+      "siteLangs": [
+        "en"
+      ],
+      "appLangs": [
+        "en"
+      ],
+      "price": {},
+      "free": false,
+      "familySharing": false,
+      "limitCount": 4,
+      "trademarks": []
+    },
+    {
+      "slug": "kimariji",
+      "status": "pre_release",
+      "names": {
+        "ja": "決まり字稽古 ― 百人一首かるた練習"
+      },
+      "romanName": "Kimariji Keiko",
+      "oneLiner": "Solo practice for competitive karuta with the hundred poems, in Japanese.",
+      "storeUrl": null,
+      "version": null,
+      "minIOS": "18.0",
+      "devices": [
+        "iPhone",
+        "iPad",
+        "iPhone Duo"
+      ],
+      "schemaApplicationCategory": "GameApplication",
+      "defaultLang": "ja",
+      "siteLangs": [
+        "ja",
+        "en"
+      ],
+      "appLangs": [
+        "ja"
+      ],
+      "price": {},
+      "free": false,
+      "familySharing": false,
+      "limitCount": 4,
+      "trademarks": []
+    },
+    {
+      "slug": "scopachiara",
+      "status": "pre_release",
+      "names": {
+        "it": "Scopa Chiara: Carte Offline",
+        "en": "Scopa Chiara: Offline Cards"
+      },
+      "romanName": null,
+      "oneLiner": "Two-player Scopa against the computer, offline. Swap seats and replay the same cards.",
+      "storeUrl": null,
+      "version": null,
+      "minIOS": "18.0",
+      "devices": [
+        "iPhone",
+        "iPad",
+        "iPhone Duo"
+      ],
+      "schemaApplicationCategory": "GameApplication",
+      "defaultLang": "it",
+      "siteLangs": [
+        "it",
+        "en"
+      ],
+      "appLangs": [
+        "it",
+        "en"
+      ],
+      "price": {},
+      "free": false,
+      "familySharing": false,
+      "limitCount": 3,
+      "trademarks": []
+    },
+    {
+      "slug": "beloteclaire",
+      "status": "pre_release",
+      "names": {
+        "fr": "Belote Claire: Coach Belote"
+      },
+      "romanName": null,
+      "oneLiner": "Practice the first call in French Belote: take or pass, compared over a hundred deals.",
+      "storeUrl": null,
+      "version": null,
+      "minIOS": "18.0",
+      "devices": [
+        "iPhone",
+        "iPad",
+        "iPhone Duo"
+      ],
+      "schemaApplicationCategory": "GameApplication",
+      "defaultLang": "fr",
+      "siteLangs": [
+        "fr",
+        "en"
+      ],
+      "appLangs": [
+        "fr"
+      ],
+      "price": {},
+      "free": false,
+      "familySharing": false,
+      "limitCount": 4,
       "trademarks": []
     }
   ]

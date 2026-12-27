@@ -9,13 +9,13 @@ const site = fileURLToPath(new URL("..", import.meta.url));
 const { apps, developer } = JSON.parse(readFileSync(`${site}data/public-apps.json`, "utf8"));
 const b64 = (path, type) => `data:${type};base64,${readFileSync(site + path).toString("base64")}`;
 const media = (path) => b64(`public/media/${path}`, "image/webp");
-const brand = (a) => (a.names.en).split(/\s*[:：]\s*|\s+[-·]\s+/)[0];
+const brand = (a) => (a.names.en ?? a.romanName ?? a.names[a.defaultLang]).split(/\s*[:：]\s*|\s+[-·]\s+/)[0];
 const css = `@font-face { font-family: H; src: url(${b64("app/fonts/hanken-grotesk-latin-wght-normal.woff2", "font/woff2")}); font-weight: 100 900; }
 * { box-sizing: border-box; margin: 0; } body { width: 1200px; height: 630px; overflow: hidden; font-family: H; background: var(--bg); color: var(--ink); position: relative; }
 .t { position: absolute; left: 80px; top: 0; bottom: 0; width: 600px; display: flex; flex-direction: column; justify-content: center; gap: 30px; }
 .i { width: 132px; height: 132px; border-radius: 30px; } h1 { font-size: 104px; line-height: 1; font-weight: 680; letter-spacing: -0.03em; } p { font-size: 34px; color: var(--soft); }
 .s { position: absolute; right: 90px; top: 64px; width: 360px; border: 11px solid var(--bezel); border-radius: 46px; background: var(--bezel); } .s img { width: 100%; display: block; border-radius: 35px; }
-.row { display: flex; gap: 22px; } .row img { width: 116px; height: 116px; border-radius: 26px; }`;
+.row { display: flex; flex-wrap: wrap; gap: 22px; max-width: 806px; } .row img { width: 116px; height: 116px; border-radius: 26px; }`;
 const vars = (o) => Object.entries(o).map(([k, v]) => `${k}:${v}`).join(";");
 const html = (style, body) => `<!doctype html><meta charset="utf-8"><style>${css}</style><body style="${style}">${body}`;
 

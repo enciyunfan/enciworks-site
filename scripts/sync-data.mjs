@@ -13,7 +13,7 @@ if (!existsSync(source)) {
 
 const raw = JSON.parse(readFileSync(source, "utf8"));
 const PUBLIC_LEVELS = new Set(["A", "B"]);
-const PUBLIC_STATUS = new Set(["live", "in_review"]);
+const PUBLIC_STATUS = new Set(["live", "in_review", "pre_release"]);
 
 const apps = raw.apps
   .filter((a) => PUBLIC_LEVELS.has(a.publishLevel) && PUBLIC_STATUS.has(a.status))
@@ -23,6 +23,7 @@ const apps = raw.apps
       slug: a.slug,
       status: a.status,
       names: a.names,
+      romanName: a.romanName ?? null,
       oneLiner: a.oneLiner,
       storeUrl: live ? (a.storeUrl ?? a.storeUrlWhenLive) : null,
       version: live ? a.version : null,
@@ -31,6 +32,7 @@ const apps = raw.apps
       schemaApplicationCategory: a.schemaApplicationCategory,
       defaultLang: a.defaultLang,
       siteLangs: a.siteLangs,
+      appLangs: a.appLangs ?? a.siteLangs,
       price: a.price.known,
       free: a.iap === null,
       familySharing: a.iap?.familySharing ?? null,

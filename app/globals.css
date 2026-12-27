@@ -162,3 +162,4 @@ pre code { overflow-wrap: normal; }
   .stack th, .stack td { display: block; border: 0; padding: 0.15rem 0; }
   .stack td::before { content: attr(data-label) ": "; color: var(--quiet); }
 }
+.keep { white-space: nowrap; }

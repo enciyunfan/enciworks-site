@@ -19,6 +19,8 @@ interface Common {
   restore: string; restoreText: (where: string, label: string) => string;
   refund: string; refundText: string;
   family: string; familyText: (paid: string) => string;
+  /** For upgrades without Family Sharing. Written only in the languages that need it. */
+  noFamily?: string;
   newDevice: string;
 }
 
@@ -40,6 +42,7 @@ export const common: Record<string, Common> = {
     restore: "Restore a purchase", restoreText: (w, l) => `In the app, open ${w} and tap “${l}” while signed in with the Apple Account that made the purchase. It is a one-time purchase and is not charged again.`,
     refund: "Refunds", refundText: `Apple handles billing and refunds. Requests go through ${REFUND}. We cannot issue refunds ourselves.`,
     family: "Family Sharing", familyText: (p) => `${p} can be shared with your family group through Apple’s Family Sharing.`,
+    noFamily: "Family Sharing is not available for this purchase. Each person buys it with their own Apple Account.",
     newDevice: "Moving to a new iPhone or iPad",
   },
   de: {
@@ -76,6 +79,7 @@ export const common: Record<string, Common> = {
     restore: "Restaurer un achat", restoreText: (w, l) => `Dans l’app, ouvrir ${w} et toucher « ${l} », avec le compte Apple utilisé pour l’achat. C’est un achat unique, il n’est pas facturé une seconde fois.`,
     refund: "Remboursement", refundText: `Apple gère la facturation et les remboursements. La demande se fait sur ${REFUND}. Nous ne pouvons pas rembourser nous-mêmes.`,
     family: "Partage familial", familyText: (p) => `${p} est compatible avec le partage familial d’Apple.`,
+    noFamily: "Cet achat n’est pas compatible avec le partage familial. Chaque personne l’effectue avec son propre compte Apple.",
     newDevice: "Passer à un nouvel iPhone ou iPad",
   },
   it: {
@@ -94,6 +98,7 @@ export const common: Record<string, Common> = {
     restore: "Ripristinare un acquisto", restoreText: (w, l) => `Nell’app, aprire ${w} e toccare “${l}”, con l’Apple Account usato per l’acquisto. È un acquisto unico e non viene addebitato di nuovo.`,
     refund: "Rimborsi", refundText: `Fatturazione e rimborsi sono gestiti da Apple. Le richieste si fanno su ${REFUND}. Noi non possiamo emettere rimborsi.`,
     family: "In famiglia", familyText: (p) => `${p} si può condividere con il gruppo tramite “In famiglia” di Apple.`,
+    noFamily: "Questo acquisto non si può condividere con “In famiglia”. Ogni persona lo effettua con il proprio Apple Account.",
     newDevice: "Passare a un nuovo iPhone o iPad",
   },
   es: {
@@ -166,6 +171,7 @@ export const common: Record<string, Common> = {
     restore: "購入の復元", restoreText: (w, l) => `購入時と同じApple Accountでサインインし、アプリの${w}を開いて「${l}」をタップしてください。お支払いは一度だけで、再び請求されることはありません。`,
     refund: "返金", refundText: `お支払いと返金はAppleが扱います。お手続きはこちらから：${REFUND} 開発者から返金することはできません。`,
     family: "ファミリー共有", familyText: (p) => `${p}はAppleのファミリー共有に対応しています。`,
+    noFamily: "この購入はファミリー共有の対象外です。お使いになる方ごとのApple Accountでご購入ください。",
     newDevice: "新しいiPhoneやiPadに移るとき",
   },
   ko: {
@@ -257,10 +263,12 @@ interface SupportInput {
   intro: string;
   topics: Block[];
   /** Paid apps only: where the restore button is, what it says, and the name of the upgrade at the start of a sentence. */
-  restore?: { where: string; label: string; paid: string };
+  restore?: { where: string; label: string; paid: string; family?: false };
   newDevice: string[];
   del: string[];
 }
+
+function missing(lang: string): never { throw new Error(`No text about Family Sharing in ${lang}`); }
 
 export function supportDoc(lang: string, d: SupportInput): LegalCopy {
   const c = common[lang];
@@ -271,7 +279,7 @@ export function supportDoc(lang: string, d: SupportInput): LegalCopy {
       ...(d.restore ? [
         { h: c.restore, p: [c.restoreText(d.restore.where, d.restore.label)] },
         { h: c.refund, p: [c.refundText] },
-        { h: c.family, p: [c.familyText(d.restore.paid)] },
+        { h: c.family, p: [d.restore.family === false ? c.noFamily ?? missing(lang) : c.familyText(d.restore.paid)] },
       ] : []),
       { h: c.newDevice, p: d.newDevice },
       { h: c.del, p: d.del },

@@ -25,6 +25,12 @@ PAD = {
     "amizu": (166, 391, 1034, 1300),  # empty below the page
     "evenhead": (148, 212, 1052, 873),
 }
+# These screens were already cropped to the app when they were collected. The box is None: keep all of it, scaled to this width.
+WHOLE = {"PHONE": 526, "PAD": 880}
+for s in ("hoopproof", "paperhex", "kimariji", "scopachiara", "beloteclaire"):
+    PHONE[s] = PAD[s] = None
+# Below the red band there is only empty mat.
+BAND = {"kimariji": (0, 0, 720, 1290)}
 STORE_LANG = {"en": "en-US", "de": "de-DE", "fr": "fr-FR", "it": "it", "es": "es-ES", "nl": "nl-NL", "zh-Hans": "zh-Hans",
               "pt-BR": "pt-BR", "ja": "ja", "ko": "ko", "zh-Hant": "zh-Hant"}
 # Extra screens used by finished product pages: slug -> [(file, box)]
@@ -35,12 +41,22 @@ SCREENS = {
     "split": [("iphone-01", PHONE), ("iphone-02", PHONE), ("iphone-03", PHONE), ("ipad-04", PAD)],
     "jasscoach": [("iphone-01", PHONE), ("iphone-02", PHONE), ("iphone-04", PHONE), ("ipad-05", PAD)],
     "amizu": [("iphone-01", PHONE), ("iphone-03", PHONE), ("iphone-05", PHONE), ("ipad-04", PAD)],
+    "hoopproof": [("iphone-01", PHONE), ("iphone-02", PHONE), ("iphone-03", PHONE), ("ipad-01", PAD)],
+    "paperhex": [("iphone-01", PHONE), ("iphone-03", PHONE), ("iphone-02", PHONE), ("ipad-04", PAD)],
+    "kimariji": [("iphone-01", PHONE), ("iphone-02", BAND), ("iphone-04", BAND), ("ipad-06", PAD)],
+    "scopachiara": [("iphone-01", PHONE), ("iphone-02", PHONE), ("iphone-03", PHONE), ("ipad-04", PAD)],
+    "beloteclaire": [("iphone-01", PHONE), ("iphone-02", PHONE), ("iphone-04", PHONE), ("ipad-03", PAD)],
     "evenhead": [("iphone-01", PHONE), ("iphone-06", PHONE), ("iphone-04", PHONE), ("ipad-02", PAD)],
 }
 
 jobs = []
 def cut(src, box, dst):
-    im = Image.open(src).convert("RGB").crop(box)
+    im = Image.open(src).convert("RGB")
+    if box:
+        im = im.crop(box)
+    if box is None or im.width == 720:
+        w = WHOLE["PAD" if dst.name.startswith("ipad") else "PHONE"]
+        im = im.resize((w, round(im.height * w / im.width)), Image.LANCZOS)
     dst.parent.mkdir(parents=True, exist_ok=True)
     im.save(dst, "WEBP", quality=80, method=6)
     return str(dst.relative_to(OUT)), im.size

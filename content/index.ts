@@ -1,24 +1,30 @@
 import type { AppContent } from "./types";
 import * as amizuLegal from "./amizu";
 import { product as amizu } from "./amizu-product";
+import * as beloteclaire from "./beloteclaire";
 import * as evenheadLegal from "./evenhead";
 import { product as evenhead } from "./evenhead-product";
 import { discardGuide, harmonyHub, supportedInverters, videoCsv } from "./guides";
+import * as hoopproof from "./hoopproof";
 import * as jasscoach from "./jasscoach";
 import * as keypaneLegal from "./keypane-legal";
 import { product as keypane } from "./keypane-product";
+import * as kimariji from "./kimariji";
+import * as paperhex from "./paperhex";
 import * as pegcraft from "./pegcraft";
+import * as scopachiara from "./scopachiara";
 import * as split from "./split";
 import * as wattpaneLegal from "./wattpane-legal";
 import { product as wattpane } from "./wattpane-product";
 
 const UPDATED = "2026-12-25";
+const NEW_APPS = "2026-12-27";
 /** The guides first appeared on the old site on this day. */
 const GUIDES_PUBLISHED = "2026-12-20";
 /** Privacy and support texts. `effective` is the date on the old page; it is left out where that page had none. */
-const legal = (m: { privacy: AppContent["privacy"]["copy"]; support: AppContent["support"]["copy"] }, effective?: string) => ({
-  privacy: { effective, updated: UPDATED, copy: m.privacy },
-  support: { updated: UPDATED, copy: m.support },
+const legal = (m: { privacy: AppContent["privacy"]["copy"]; support: AppContent["support"]["copy"] }, effective?: string, updated = UPDATED) => ({
+  privacy: { effective, updated, copy: m.privacy },
+  support: { updated, copy: m.support },
 });
 
 /** An app without `product` is shown on the home page without a link; its privacy and support pages are published. */
@@ -50,12 +56,32 @@ export const content: Record<string, AppContent> = {
     ...legal(jasscoach),
   },
   amizu: {
-    product: { updated: UPDATED, copy: amizu, wide: "ipad-04", phones: ["iphone-03", "iphone-05"], showWhole: "iphone-03" },
+    product: { updated: NEW_APPS, copy: amizu, wide: "ipad-04", phones: ["iphone-03", "iphone-05"], showWhole: "iphone-03" },
     legalOrder: ["ja", "en"],
     ...legal(amizuLegal, "2026-12-23"),
   },
   evenhead: {
-    product: { updated: UPDATED, copy: evenhead, wide: "ipad-02", phones: ["iphone-06", "iphone-04"], showEnd: "iphone-06" },
+    product: { updated: NEW_APPS, copy: evenhead, wide: "ipad-02", phones: ["iphone-06", "iphone-04"], showEnd: "iphone-06" },
     ...legal(evenheadLegal),
+  },
+  hoopproof: {
+    product: { updated: NEW_APPS, copy: hoopproof.product, wide: "ipad-01", phones: ["iphone-02", "iphone-03"], showEnd: "iphone-02" },
+    ...legal(hoopproof, undefined, NEW_APPS),
+  },
+  paperhex: {
+    product: { updated: NEW_APPS, copy: paperhex.product, wide: "ipad-04", phones: ["iphone-03", "iphone-02"] },
+    ...legal(paperhex, undefined, NEW_APPS),
+  },
+  kimariji: {
+    product: { updated: NEW_APPS, copy: kimariji.product, wide: "ipad-06", phones: ["iphone-02", "iphone-04"], showEnd: ["iphone-02", "iphone-04"] },
+    ...legal(kimariji, undefined, NEW_APPS),
+  },
+  scopachiara: {
+    product: { updated: NEW_APPS, copy: scopachiara.product, wide: "ipad-04", phones: ["iphone-02", "iphone-03"], showEnd: "iphone-03" },
+    ...legal(scopachiara, undefined, NEW_APPS),
+  },
+  beloteclaire: {
+    product: { updated: NEW_APPS, copy: beloteclaire.product, wide: "ipad-03", phones: ["iphone-02", "iphone-04"] },
+    ...legal(beloteclaire, undefined, NEW_APPS),
   },
 };

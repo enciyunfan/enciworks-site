@@ -30,7 +30,7 @@ const sourceFiles = ["app", "components", "content", "data", "lib", "scripts", "
 if (existsSync(privateFile)) {
   const raw = JSON.parse(readFileSync(privateFile, "utf8")).apps;
   const known = new Set(data.apps.map((a) => a.slug));
-  const words = raw.filter((a) => !known.has(a.slug)).flatMap((a) => [a.slug, a.appId, a.bundleId, a.name, ...Object.values(a.names ?? {}), ...Object.values(a.names ?? {}).map((n) => n.split(/[:：]| - | · /)[0].trim())]).filter((w) => w && w.length > 3);
+  const words = raw.filter((a) => !known.has(a.slug)).flatMap((a) => [a.slug, a.appId, a.bundleId, a.name, ...Object.values(a.names ?? {}), ...Object.values(a.names ?? {}).map((n) => n.split(/[:：]| - | · | ― /)[0].trim())]).filter((w) => w && w.length > 3);
   for (const f of [...files, ...sourceFiles].filter((f) => /\.(html|css|txt|xml|json|csv|mjs|ts|tsx|py|svg)$/.test(f))) {
     const body = readFileSync(f, "utf8").toLowerCase();
     for (const w of new Set(words)) if (body.includes(w.toLowerCase())) fail(f, `mentions unpublished "${w}"`);
@@ -135,7 +135,8 @@ for (const app of data.apps) {
     const toNumber = (s) => Number(/^\d{1,3}(,\d{3})+$/.test(s) ? s.replaceAll(",", "") : s.replace(",", "."));
     const shown = [...page.text.matchAll(new RegExp(String.raw`(?:(?:US)?[$€¥￥]|CHF|USD)\s?(${NUM})|(${NUM})\s?(?:€|\$|US\$|USD|CHF|円)`, "g"))].map((m) => toNumber(m[1] ?? m[2]));
     for (const p of shown) if (!Object.values(app.price).includes(p)) fail(path, `price ${p} is not in the data`);
-    if (!app.free && !shown.length) fail(path, "no price");
+    if (Object.keys(app.price).length && !shown.length) fail(path, "no price");
+    if (app.status === "live" && !app.free && !shown.length) fail(path, "live app without a price");
     if (app.free && shown.length) fail(path, "price on a free app");
   }
 }
@@ -165,9 +166,9 @@ for (const [path, page] of pages) {
     for (const k of ["image", "screenshot"]) if (n[k] && !localFile(n[k])) say(`${k} does not exist`);
     if (need === [n["@type"]].flat()[0] && isProduct) {
       if (n.url !== ORIGIN + path) say("wrong url");
-      if (n.alternateName !== (app.names[lang] ?? app.names.en)) say("name differs from the data");
+      if (n.alternateName !== (app.names[lang] ?? app.names.en ?? app.names[app.defaultLang])) say("name differs from the data");
       for (const s of [n.name, n.description, ...n.featureList]) if (!inPage(page, s)) say(`not on the page: ${s}`);
-      if (n.inLanguage.join() !== app.siteLangs.join() || n.applicationCategory !== app.schemaApplicationCategory) say("languages or category differ from the data");
+      if (n.inLanguage.join() !== app.appLangs.join() || n.applicationCategory !== app.schemaApplicationCategory) say("languages or category differ from the data");
       if (!n.operatingSystem.includes(app.minIOS.replace(/\.0$/, ""))) say("wrong iOS version");
       if (app.storeUrl ? n.downloadUrl !== app.storeUrl || n.offers?.price !== "0" || !n.offers.priceCurrency : "downloadUrl" in n || "offers" in n) say("offer does not match the status");
     }
