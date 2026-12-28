@@ -226,6 +226,7 @@ export const common: Record<string, Common> = {
     restore: "恢复购买", restoreText: (w, l) => `使用当初购买的 Apple 账户登录，在 App 内打开${w}，轻点“${l}”。这是一次性购买，不会再次收费。`,
     refund: "退款", refundText: `付款与退款由 Apple 处理，请在这里申请：${REFUND} 我们无法自行退款。`,
     family: "家人共享", familyText: (p) => `${p}支持 Apple 的家人共享。`,
+    noFamily: "这项购买不支持家人共享，需要使用各自的 Apple 账户购买。",
     newDevice: "换到新的 iPhone 或 iPad",
   },
 };

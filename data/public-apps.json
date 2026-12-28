@@ -183,9 +183,11 @@
         "en",
         "zh-Hans"
       ],
-      "price": {},
-      "free": true,
-      "familySharing": null,
+      "price": {
+        "USD": 19.99
+      },
+      "free": false,
+      "familySharing": false,
       "limitCount": 3,
       "trademarks": [
         "GoPro",

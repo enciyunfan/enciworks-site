@@ -48,10 +48,10 @@ export const content: Record<string, AppContent> = {
     guides: { "cribbage-discard-guide": { published: GUIDES_PUBLISHED, updated: UPDATED, copy: discardGuide } },
   },
   split: {
-    product: { updated: UPDATED, copy: split.product, wide: "ipad-04", phones: ["iphone-02", "iphone-03"] },
+    product: { updated: NEW_APPS, copy: split.product, wide: "ipad-04", phones: ["iphone-02", "iphone-03"] },
     // The old page began with Chinese, and the Chinese store page may link to it without an anchor.
     legalOrder: ["zh-Hans", "en"],
-    ...legal(split, "2026-12-17"),
+    ...legal(split, "2026-12-17", NEW_APPS),
     guides: { "onboard-video-csv-guide": { published: GUIDES_PUBLISHED, updated: UPDATED, copy: videoCsv } },
   },
   jasscoach: {
