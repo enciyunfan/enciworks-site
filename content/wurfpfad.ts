@@ -13,7 +13,7 @@ export const product: Record<string, ProductCopy> = {
     demoNote: "Die Bilder zeigen Beispielrunden.",
     pricing: "Einzelne Runden sind kostenlos. „Komplettes Training“ gibt es als einmaligen Kauf.",
     features: [
-      { title: "Nach der Runde siehst du deinen Weg", text: "Eine Linie verbindet die Treffer auf der Scheibe. Die gestrichelte Strecke führt zum verpassten Doppel. Vertippt? Tipp den Dart an und korrigiere das Feld. Wurfpfad berechnet den Rest neu.", alt: "Ein Dartboard auf dem iPad mit einer hellen Linie über drei Treffer und einem gestrichelten Ende am Doppel 16." },
+      { title: "Nach der Runde siehst du deinen Weg", text: "Eine Linie verbindet die Treffer auf der Scheibe. Die gepunktete Strecke führt zum verpassten Doppel. Vertippt? Tipp den Dart an und korrigiere das Feld. Wurfpfad berechnet den Rest neu.", alt: "Ein Dartboard auf dem iPad mit Treffern auf der einfachen 14 und der Triple 12. Eine gepunktete Linie führt zur Doppel 16." },
       { title: "Ein Plan, den du von der Linie aus liest", text: "Die Karte zeigt vor dem Wurf die Triple 14 als erstes Ziel. Triffst du die einfache 14, bleiben 68. Über Triple 12 kommst du auf 32. Für andere Restzahlen gibt es eine Suche.", alt: "Die Karte für 82 Punkte: zuerst T14, nach einer einfachen 14 weiter mit T12." },
       { title: "Fünf Übungssets für dein Training", text: "Ganze Runden, der zweite Dart, der letzte Dart, ungerade Reste und eine Doppel-Leiter von 40 bis 8. Du kannst jederzeit aufhören und später weitermachen.", alt: "Die Auswahl der Übungssets mit „Letzter Dart“ und den Resten 57, 45, 50, 60, 36, 48, 53 und 41." },
     ],
@@ -50,7 +50,7 @@ export const product: Record<string, ProductCopy> = {
     demoNote: "The app is in German. The pictures show sample turns.",
     pricing: "Individual turns are free. Full training is a one-time purchase.",
     features: [
-      { title: "See your turn as a path", text: "A line joins your hits on the board. A dashed line points to the double you missed. Entered the wrong field? Tap the dart to correct it and see the new score.", alt: "A dartboard on iPad with a bright line through three hits and a dashed end at double 16." },
+      { title: "See your turn as a path", text: "A line joins your hits on the board. A dotted line points to the double you missed. Entered the wrong field? Tap the dart to correct it and see the new score.", alt: "A dartboard on iPad with two hits on single 14 and treble 12. A dotted line leads to double 16." },
       { title: "A plan you can read from the oche", text: "The card suggests treble 14 to start. If you hit single 14 instead, you have 68 left. Treble 12 leaves 32. You can look up other scores too.", alt: "The card for 82: treble 14 first, then treble 12 after a single 14." },
       { title: "Five practice sets", text: "Full turns, the second dart, the last dart, odd scores and a ladder of doubles from 40 down to 8. Stop whenever you like and pick it up later.", alt: "The list of practice sets showing “Letzter Dart”, last dart, with eight scores from 57 to 41." },
     ],

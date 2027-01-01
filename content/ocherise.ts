@@ -16,7 +16,7 @@ export const product: Record<string, ProductCopy> = {
       {
         title: "Three tournaments in one long night",
         text: "Start at the Harbour Open, play under the northern lights at the Northlight Cup and reach the Daybreak Crown at sunrise. Each stop has three opponents. The first player to win two legs takes the match.",
-        alt: "The Northlight Cup on iPad. Wren is next in the semi-final, with the tournament ladder below a board lit by the aurora.",
+        alt: "The Northlight Cup on iPad. The next opponent is Wren, below a board lit by the aurora.",
       },
       {
         title: "Take that dart again",
