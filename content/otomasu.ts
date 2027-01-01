@@ -65,7 +65,7 @@ export const privacy: Record<string, LegalCopy> = {
     intro: "おとマスはプレイ中のデータを開発者に送信しません。アカウント登録、広告、利用状況の分析、トラッキング、第三者のSDKはありません。",
     blocks: [
       { h: "端末内の記録", p: ["最後に保存できた一局の日時、位置と音の並び、キーを押した時点、遊び方の設定を端末に保存します。読み込めない記録は端末内に別に残る場合があります。端末の設定によってはバックアップにも含まれます。"] },
-      { h: "音について", p: ["音は端末内で合成します。マイクを使わず、周囲の音や声を録音しません。"] },
+      { h: "音について", p: ["音は端末内で合成します。マイクを使わず、周囲の音や声を録音しません。端末の傾きは画面の演出にだけ使い、保存も送信もしません。"] },
       { h: "購入とダウンロード", p: [`有料ダウンロードの手続きはAppleが行います。アプリ内課金はなく、アプリが支払い情報を受け取ることはありません。Appleのプライバシーポリシーは ${apple} をご覧ください。`] },
       { h: "データを削除するには", p: ["端末の設定で「Appを削除」を選ぶと記録と設定が消えます。「Appを取り除く」ではデータが残ります。バックアップは別に管理してください。"] },
       { h: "お問い合わせと変更", p: [`Enci Wang（${MAIL}）へのメールはGoogleのGmailで受け取り、アドレスと本文は返信のために使います。削除をご希望の場合はご連絡ください。データの取り扱いを変更する場合は、このページを更新します。`] },
@@ -76,7 +76,7 @@ export const privacy: Record<string, LegalCopy> = {
     intro: "OtoMasu sends no gameplay data to the developer. There are no accounts, ads, analytics, tracking or third-party SDKs.",
     blocks: [
       { h: "On your device", p: ["The game keeps your preferences and the last successfully saved complete round, including its date, sequence of squares and sounds, and button timings. An unreadable file may be set aside locally. Device backups may include this data."] },
-      { h: "Sound", p: ["The device generates the sounds. The game never uses the microphone or records your voice or surroundings."] },
+      { h: "Sound", p: ["The device generates the sounds. The game never uses the microphone or records your voice or surroundings. Device tilt is used only for visual effects. Tilt readings are neither saved nor sent anywhere."] },
       { h: "Purchasing the game", p: [`Apple handles payment for the download. OtoMasu has no in-app purchases and does not receive your payment details. See Apple’s privacy policy at ${apple}`] },
       { h: "Removing data", p: ["Choose Delete App in device settings to remove local rounds and preferences. Offloading keeps the data. Manage device backups separately."] },
       { h: "Contact and updates", p: [`Enci Wang receives support requests at ${MAIL} through Google’s Gmail. Your email address and message are used to reply. You can ask to have the conversation deleted. Changes to data handling will be reflected on this page.`] },
