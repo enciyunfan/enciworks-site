@@ -13,9 +13,9 @@ const brand = (a) => (a.names.en ?? a.romanName ?? a.names[a.defaultLang]).split
 const css = `@font-face { font-family: H; src: url(${b64("app/fonts/hanken-grotesk-latin-wght-normal.woff2", "font/woff2")}); font-weight: 100 900; }
 * { box-sizing: border-box; margin: 0; } body { width: 1200px; height: 630px; overflow: hidden; font-family: H; background: var(--bg); color: var(--ink); position: relative; }
 .t { position: absolute; left: 80px; top: 0; bottom: 0; width: 600px; display: flex; flex-direction: column; justify-content: center; gap: 30px; }
-.i { width: 132px; height: 132px; border-radius: 30px; } h1 { font-size: 104px; line-height: 1; font-weight: 680; letter-spacing: -0.03em; } p { font-size: 34px; color: var(--soft); }
+.i { width: 132px; height: 132px; border-radius: 30px; } h1 { font-size: 91px; overflow-wrap: anywhere; line-height: 1; font-weight: 680; letter-spacing: -0.03em; } p { font-size: 34px; color: var(--soft); }
 .s { position: absolute; right: 90px; top: 64px; width: 360px; border: 11px solid var(--bezel); border-radius: 46px; background: var(--bezel); } .s img { width: 100%; display: block; border-radius: 35px; }
-.row { display: flex; flex-wrap: wrap; gap: 22px; max-width: 806px; } .row img { width: 116px; height: 116px; border-radius: 26px; }`;
+.row { display: flex; flex-wrap: wrap; gap: 22px; max-width: 806px; } .row img { width: 92px; height: 92px; border-radius: 21px; }`;
 const vars = (o) => Object.entries(o).map(([k, v]) => `${k}:${v}`).join(";");
 const html = (style, body) => `<!doctype html><meta charset="utf-8"><style>${css}</style><body style="${style}">${body}`;
 
@@ -30,6 +30,7 @@ try {
     await page.screenshot({ path: `${site}public/share/${name}.jpg`, type: "jpeg", quality: 86 });
   };
   for (const a of apps) {
+    if (process.argv.length > 2 && !process.argv.slice(2).includes(a.slug)) continue;
     await draw(a.slug, html(vars(theme(a.slug)), `<div class="t"><img class="i" src="${media(`${a.slug}/icon.webp`)}"><h1>${brand(a)}</h1><p>${developer.domain}</p></div><div class="s"><img src="${media(`${a.slug}/en/iphone-01.webp`)}"></div>`));
   }
   await draw("site", html("--bg:#ffffff;--ink:#15181c;--soft:#565d66", `<div class="t" style="width:1040px"><h1>${developer.siteName}</h1><p>iPhone and iPad apps by ${developer.displayName}</p><div class="row">${apps.map((a) => `<img src="${media(`${a.slug}/icon.webp`)}">`).join("")}</div></div>`));

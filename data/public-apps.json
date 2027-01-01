@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-27",
+  "checkedAt": "2027-01-01",
   "developer": {
     "displayName": "Enci Wang",
     "storeSellerName": "恩赐 王",
@@ -486,6 +486,161 @@
       "free": false,
       "familySharing": false,
       "limitCount": 4,
+      "trademarks": []
+    },
+    {
+      "slug": "ocherise",
+      "status": "pre_release",
+      "names": {
+        "en": "OcheRise: Darts Career"
+      },
+      "romanName": null,
+      "oneLiner": "Play an offline darts career and retry a missed checkout without changing the match result.",
+      "storeUrl": null,
+      "version": null,
+      "minIOS": "18.0",
+      "devices": [
+        "iPhone",
+        "iPad",
+        "iPhone Duo"
+      ],
+      "schemaApplicationCategory": "GameApplication",
+      "defaultLang": "en",
+      "siteLangs": [
+        "en"
+      ],
+      "appLangs": [
+        "en"
+      ],
+      "price": {},
+      "free": false,
+      "familySharing": false,
+      "limitCount": 3,
+      "trademarks": []
+    },
+    {
+      "slug": "kifukurabe",
+      "status": "pre_release",
+      "names": {
+        "ja": "棋譜くらべ帳 - 将棋の棋譜比較・検討"
+      },
+      "romanName": "KifuKurabe",
+      "oneLiner": "Compare two shogi game records move by move, follow variations and read both sets of comments on the same board.",
+      "storeUrl": null,
+      "version": null,
+      "minIOS": "18.0",
+      "devices": [
+        "iPhone",
+        "iPad",
+        "iPhone Duo"
+      ],
+      "schemaApplicationCategory": "EducationalApplication",
+      "defaultLang": "ja",
+      "siteLangs": [
+        "ja",
+        "en"
+      ],
+      "appLangs": [
+        "ja"
+      ],
+      "price": {},
+      "free": false,
+      "familySharing": false,
+      "limitCount": 3,
+      "trademarks": []
+    },
+    {
+      "slug": "hansulab",
+      "status": "pre_release",
+      "names": {
+        "ko": "장기 한수연구실 - 대국과 복기"
+      },
+      "romanName": "HansuLab",
+      "oneLiner": "Play janggi offline, revisit a missed move and continue from a different line while keeping the original game.",
+      "storeUrl": null,
+      "version": null,
+      "minIOS": "18.0",
+      "devices": [
+        "iPhone",
+        "iPad",
+        "iPhone Duo"
+      ],
+      "schemaApplicationCategory": "GameApplication",
+      "defaultLang": "ko",
+      "siteLangs": [
+        "ko",
+        "en"
+      ],
+      "appLangs": [
+        "ko"
+      ],
+      "price": {},
+      "free": false,
+      "familySharing": false,
+      "limitCount": 4,
+      "trademarks": []
+    },
+    {
+      "slug": "wurfpfad",
+      "status": "pre_release",
+      "names": {
+        "de": "Wurfpfad: Darts Training"
+      },
+      "romanName": null,
+      "oneLiner": "Practise steel-tip darts at a real board, enter your hits by hand and revisit the checkouts you missed. The app is in German.",
+      "storeUrl": null,
+      "version": null,
+      "minIOS": "26.0",
+      "devices": [
+        "iPhone",
+        "iPad",
+        "iPhone Duo"
+      ],
+      "schemaApplicationCategory": "SportsApplication",
+      "defaultLang": "de",
+      "siteLangs": [
+        "de",
+        "en"
+      ],
+      "appLangs": [
+        "de"
+      ],
+      "price": {},
+      "free": false,
+      "familySharing": false,
+      "limitCount": 4,
+      "trademarks": []
+    },
+    {
+      "slug": "otomasu",
+      "status": "pre_release",
+      "names": {
+        "ja": "おとマス - Dual N-Back 記憶ゲーム"
+      },
+      "romanName": "OtoMasu",
+      "oneLiner": "Match squares and sounds in a Dual N-Back game, then replay the two beats that caught you out.",
+      "storeUrl": null,
+      "version": null,
+      "minIOS": "26.0",
+      "devices": [
+        "iPhone",
+        "iPad",
+        "iPhone Duo"
+      ],
+      "schemaApplicationCategory": "GameApplication",
+      "defaultLang": "ja",
+      "siteLangs": [
+        "ja",
+        "en"
+      ],
+      "appLangs": [
+        "ja"
+      ],
+      "price": {},
+      "free": false,
+      "paidDownload": true,
+      "familySharing": null,
+      "limitCount": 3,
       "trademarks": []
     }
   ]

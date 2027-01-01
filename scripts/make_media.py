@@ -2,7 +2,7 @@
 """Cuts icons and app screens out of the private materials folder into public/media.
 Run from anywhere: python3 scripts/make_media.py . Needs Pillow. Output is committed.
 The store screenshots carry a marketing headline; only the app screen itself is kept."""
-import json
+import json, sys
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from PIL import Image
@@ -27,7 +27,7 @@ PAD = {
 }
 # These screens were already cropped to the app when they were collected. The box is None: keep all of it, scaled to this width.
 WHOLE = {"PHONE": 526, "PAD": 880}
-for s in ("hoopproof", "paperhex", "kimariji", "scopachiara", "beloteclaire"):
+for s in ("hoopproof", "paperhex", "kimariji", "scopachiara", "beloteclaire", "ocherise", "kifukurabe", "hansulab", "wurfpfad", "otomasu"):
     PHONE[s] = PAD[s] = None
 # Below the red band there is only empty mat.
 BAND = {"kimariji": (0, 0, 720, 1290)}
@@ -35,6 +35,12 @@ STORE_LANG = {"en": "en-US", "de": "de-DE", "fr": "fr-FR", "it": "it", "es": "es
               "pt-BR": "pt-BR", "ja": "ja", "ko": "ko", "zh-Hant": "zh-Hant"}
 # Extra screens used by finished product pages: slug -> [(file, box)]
 SCREENS = {
+    "ocherise": [("iphone-01", PHONE), ("iphone-03", PHONE), ("iphone-04", PHONE), ("ipad-02", PAD)],
+    "kifukurabe": [("iphone-01", PHONE), ("iphone-03", PHONE), ("iphone-04", PHONE), ("ipad-02", PAD)],
+    "hansulab": [("iphone-01", PHONE), ("iphone-03", PHONE), ("iphone-04", PHONE), ("ipad-02", PAD)],
+    "wurfpfad": [("iphone-01", PHONE), ("iphone-03", PHONE), ("iphone-04", PHONE), ("ipad-02", PAD)],
+    "otomasu": [("iphone-01", PHONE), ("iphone-03", PHONE), ("iphone-04", PHONE), ("ipad-02", PAD)],
+
     "wattpane": [("iphone-01", PHONE), ("iphone-03", PHONE), ("iphone-05", PHONE), ("ipad-02", PAD)],
     "keypane": [("iphone-01", PHONE), ("iphone-03", PHONE), ("iphone-02", PHONE), ("ipad-04", PAD)],
     "pegcraft": [("iphone-01", PHONE), ("iphone-03", PHONE), ("iphone-04", PHONE), ("ipad-02", PAD)],
@@ -67,8 +73,11 @@ def icon(src, dst):
     im.save(dst, "WEBP", quality=88, method=6)
     return str(dst.relative_to(OUT)), im.size
 
+selected = set(sys.argv[1:])
 for a in apps:
     s = a["slug"]
+    if selected and s not in selected:
+        continue
     jobs.append((icon, (MATERIALS / f"icons/{s}.png", OUT / s / "icon.webp")))
     jobs.append((cut, (MATERIALS / f"screenshots/{s}/en-US/iphone-01.webp", PHONE[s], OUT / s / "en/iphone-01.webp")))
     for name, boxes in SCREENS.get(s, []):
@@ -78,5 +87,8 @@ for a in apps:
 with ThreadPoolExecutor(4) as pool:
     sizes = dict(pool.map(lambda j: j[0](*j[1]), jobs))
 manifest = {k: {"w": w, "h": h} for k, (w, h) in sorted(sizes.items())}
+if selected:
+    previous = json.loads((SITE / "data/media.json").read_text())
+    manifest = dict(sorted(({k:v for k,v in previous.items() if k.split("/")[0] not in selected} | manifest).items()))
 (SITE / "data/media.json").write_text(json.dumps(manifest, indent=1) + "\n")
 print(len(manifest), "files", sum((OUT / k).stat().st_size for k in manifest) // 1024, "KB")

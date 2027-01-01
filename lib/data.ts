@@ -20,6 +20,7 @@ export interface App {
   appLangs: string[];
   price: Record<string, number>;
   free: boolean;
+  paidDownload?: boolean;
   familySharing: boolean | null;
   limitCount: number;
   trademarks: string[];

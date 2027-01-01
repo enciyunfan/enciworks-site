@@ -251,6 +251,42 @@
   "w": 527,
   "h": 1148
  },
+ "hansulab/en/ipad-02.webp": {
+  "w": 880,
+  "h": 1277
+ },
+ "hansulab/en/iphone-01.webp": {
+  "w": 526,
+  "h": 1143
+ },
+ "hansulab/en/iphone-03.webp": {
+  "w": 526,
+  "h": 1143
+ },
+ "hansulab/en/iphone-04.webp": {
+  "w": 526,
+  "h": 1143
+ },
+ "hansulab/icon.webp": {
+  "w": 192,
+  "h": 192
+ },
+ "hansulab/ko/ipad-02.webp": {
+  "w": 880,
+  "h": 1277
+ },
+ "hansulab/ko/iphone-01.webp": {
+  "w": 526,
+  "h": 1143
+ },
+ "hansulab/ko/iphone-03.webp": {
+  "w": 526,
+  "h": 1143
+ },
+ "hansulab/ko/iphone-04.webp": {
+  "w": 526,
+  "h": 1143
+ },
  "hoopproof/en/ipad-01.webp": {
   "w": 880,
   "h": 1140
@@ -439,6 +475,42 @@
   "w": 526,
   "h": 1144
  },
+ "kifukurabe/en/ipad-02.webp": {
+  "w": 880,
+  "h": 606
+ },
+ "kifukurabe/en/iphone-01.webp": {
+  "w": 526,
+  "h": 1143
+ },
+ "kifukurabe/en/iphone-03.webp": {
+  "w": 526,
+  "h": 1146
+ },
+ "kifukurabe/en/iphone-04.webp": {
+  "w": 526,
+  "h": 1143
+ },
+ "kifukurabe/icon.webp": {
+  "w": 192,
+  "h": 192
+ },
+ "kifukurabe/ja/ipad-02.webp": {
+  "w": 880,
+  "h": 606
+ },
+ "kifukurabe/ja/iphone-01.webp": {
+  "w": 526,
+  "h": 1143
+ },
+ "kifukurabe/ja/iphone-03.webp": {
+  "w": 526,
+  "h": 1146
+ },
+ "kifukurabe/ja/iphone-04.webp": {
+  "w": 526,
+  "h": 1143
+ },
  "kimariji/en/ipad-06.webp": {
   "w": 880,
   "h": 1173
@@ -474,6 +546,62 @@
  "kimariji/ja/iphone-04.webp": {
   "w": 526,
   "h": 942
+ },
+ "ocherise/en/ipad-02.webp": {
+  "w": 880,
+  "h": 1280
+ },
+ "ocherise/en/iphone-01.webp": {
+  "w": 526,
+  "h": 1143
+ },
+ "ocherise/en/iphone-03.webp": {
+  "w": 526,
+  "h": 1146
+ },
+ "ocherise/en/iphone-04.webp": {
+  "w": 526,
+  "h": 1143
+ },
+ "ocherise/icon.webp": {
+  "w": 192,
+  "h": 192
+ },
+ "otomasu/en/ipad-02.webp": {
+  "w": 880,
+  "h": 1277
+ },
+ "otomasu/en/iphone-01.webp": {
+  "w": 526,
+  "h": 1143
+ },
+ "otomasu/en/iphone-03.webp": {
+  "w": 526,
+  "h": 1143
+ },
+ "otomasu/en/iphone-04.webp": {
+  "w": 526,
+  "h": 1144
+ },
+ "otomasu/icon.webp": {
+  "w": 192,
+  "h": 192
+ },
+ "otomasu/ja/ipad-02.webp": {
+  "w": 880,
+  "h": 1277
+ },
+ "otomasu/ja/iphone-01.webp": {
+  "w": 526,
+  "h": 1143
+ },
+ "otomasu/ja/iphone-03.webp": {
+  "w": 526,
+  "h": 1143
+ },
+ "otomasu/ja/iphone-04.webp": {
+  "w": 526,
+  "h": 1144
  },
  "paperhex/en/ipad-04.webp": {
   "w": 880,
@@ -670,5 +798,41 @@
  "wattpane/it/iphone-05.webp": {
   "w": 526,
   "h": 1144
+ },
+ "wurfpfad/de/ipad-02.webp": {
+  "w": 880,
+  "h": 1173
+ },
+ "wurfpfad/de/iphone-01.webp": {
+  "w": 526,
+  "h": 1143
+ },
+ "wurfpfad/de/iphone-03.webp": {
+  "w": 526,
+  "h": 1143
+ },
+ "wurfpfad/de/iphone-04.webp": {
+  "w": 526,
+  "h": 1143
+ },
+ "wurfpfad/en/ipad-02.webp": {
+  "w": 880,
+  "h": 1173
+ },
+ "wurfpfad/en/iphone-01.webp": {
+  "w": 526,
+  "h": 1143
+ },
+ "wurfpfad/en/iphone-03.webp": {
+  "w": 526,
+  "h": 1143
+ },
+ "wurfpfad/en/iphone-04.webp": {
+  "w": 526,
+  "h": 1143
+ },
+ "wurfpfad/icon.webp": {
+  "w": 192,
+  "h": 192
  }
 }

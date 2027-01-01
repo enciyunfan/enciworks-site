@@ -5,6 +5,7 @@ import { home } from "@/content/site";
 
 function facts(app: App) {
   if (app.status !== "live") return null;
+  if (app.paidDownload) return `Paid download ${price(app, "en")}, no in-app purchases`;
   if (app.free) return "Free, with no in-app purchases";
   return `Free to start, one-time upgrade ${price(app, "en")}`;
 }

@@ -133,7 +133,7 @@ for (const app of data.apps) {
     if (/\{(price|updated|effective|date)\}|undefined/.test(page.html)) fail(path, "unfilled placeholder");
     const NUM = String.raw`\d{1,3}(?:,\d{3})+|\d+(?:[.,]\d+)?`;
     const toNumber = (s) => Number(/^\d{1,3}(,\d{3})+$/.test(s) ? s.replaceAll(",", "") : s.replace(",", "."));
-    const shown = [...page.text.matchAll(new RegExp(String.raw`(?:(?:US)?[$€¥￥]|CHF|USD)\s?(${NUM})|(${NUM})\s?(?:€|\$|US\$|USD|CHF|円)`, "g"))].map((m) => toNumber(m[1] ?? m[2]));
+    const shown = [...page.text.matchAll(new RegExp(String.raw`(?:(?:US)?[$€¥￥₩£]|CHF|USD|GBP|KRW)\s?(${NUM})|(${NUM})\s?(?:€|\$|US\$|USD|CHF|円|£|GBP|₩|KRW|원)`, "g"))].map((m) => toNumber(m[1] ?? m[2]));
     for (const p of shown) if (!Object.values(app.price).includes(p)) fail(path, `price ${p} is not in the data`);
     if (Object.keys(app.price).length && !shown.length) fail(path, "no price");
     if (app.status === "live" && !app.free && !shown.length) fail(path, "live app without a price");
@@ -170,7 +170,7 @@ for (const [path, page] of pages) {
       for (const s of [n.name, n.description, ...n.featureList]) if (!inPage(page, s)) say(`not on the page: ${s}`);
       if (n.inLanguage.join() !== app.appLangs.join() || n.applicationCategory !== app.schemaApplicationCategory) say("languages or category differ from the data");
       if (!n.operatingSystem.includes(app.minIOS.replace(/\.0$/, ""))) say("wrong iOS version");
-      if (app.storeUrl ? n.downloadUrl !== app.storeUrl || n.offers?.price !== "0" || !n.offers.priceCurrency : "downloadUrl" in n || "offers" in n) say("offer does not match the status");
+      if (app.storeUrl ? n.downloadUrl !== app.storeUrl || n.offers?.price !== (app.paidDownload ? String(Object.values(app.price)[0]) : "0") || !n.offers.priceCurrency : "downloadUrl" in n || "offers" in n) say("offer does not match the status");
     }
     if (n["@type"] === "TechArticle") {
       for (const s of [n.headline, n.description, n.author.name, longDate(n.datePublished, lang), longDate(n.dateModified, lang)]) if (!inPage(page, s)) say(`not on the page: ${s}`);

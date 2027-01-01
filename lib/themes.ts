@@ -2,6 +2,11 @@ import type { CSSProperties } from "react";
 
 /** Colours sampled from each app's own screens. `r` is the screen corner radius as % of its width. */
 const THEMES: Record<string, { bg: string; ink: string; soft: string; accent: string; bezel: string; r: number }> = {
+  ocherise: { bg: "#20263d", ink: "#fff6dc", soft: "#e7d6bd", accent: "#ffab6b", bezel: "#121524", r: 10 },
+  kifukurabe: { bg: "#f5ecd9", ink: "#27263a", soft: "#574d48", accent: "#9d2d3e", bezel: "#292838", r: 10 },
+  hansulab: { bg: "#143e38", ink: "#fff7df", soft: "#c7ddd1", accent: "#ffcb81", bezel: "#101f21", r: 10 },
+  wurfpfad: { bg: "#102d29", ink: "#f1fcf1", soft: "#c2dcd3", accent: "#ffcb63", bezel: "#081b19", r: 10 },
+  otomasu: { bg: "#13192d", ink: "#f6f4ff", soft: "#c5cbe1", accent: "#81e2e2", bezel: "#070c18", r: 10 },
   wattpane: { bg: "#0b1526", ink: "#f3f6fb", soft: "#b3bfd0", accent: "#f2b84b", bezel: "#24334b", r: 6 },
   keypane: { bg: "#1a1c20", ink: "#f6f3ee", soft: "#bdbab4", accent: "#f7a63c", bezel: "#34373d", r: 6 },
   pegcraft: { bg: "#2f1d11", ink: "#f8edda", soft: "#d3bfa2", accent: "#dfb868", bezel: "#54381f", r: 6 },

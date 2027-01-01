@@ -1,4 +1,9 @@
 import type { AppContent } from "./types";
+import * as ocherise from "./ocherise";
+import * as kifukurabe from "./kifukurabe";
+import * as hansulab from "./hansulab";
+import * as wurfpfad from "./wurfpfad";
+import * as otomasu from "./otomasu";
 import * as amizuLegal from "./amizu";
 import { product as amizu } from "./amizu-product";
 import * as beloteclaire from "./beloteclaire";
@@ -20,6 +25,7 @@ import * as wattpaneLegal from "./wattpane-legal";
 import { product as wattpane } from "./wattpane-product";
 
 const UPDATED = "2026-12-25";
+const JAN_APPS = "2027-01-01";
 const NEW_APPS = "2026-12-27";
 /** The guides first appeared on the old site on this day. */
 const GUIDES_PUBLISHED = "2026-12-20";
@@ -31,6 +37,26 @@ const legal = (m: { privacy: AppContent["privacy"]["copy"]; support: AppContent[
 
 /** An app without `product` is shown on the home page without a link; its privacy and support pages are published. */
 export const content: Record<string, AppContent> = {
+  ocherise: {
+    product: { updated: JAN_APPS, copy: ocherise.product, wide: "ipad-02", phones: ["iphone-03", "iphone-04"] },
+    ...legal(ocherise, JAN_APPS, JAN_APPS),
+  },
+  kifukurabe: {
+    product: { updated: JAN_APPS, copy: kifukurabe.product, wide: "ipad-02", phones: ["iphone-03", "iphone-04"] },
+    ...legal(kifukurabe, JAN_APPS, JAN_APPS),
+  },
+  hansulab: {
+    product: { updated: JAN_APPS, copy: hansulab.product, wide: "ipad-02", phones: ["iphone-03", "iphone-04"] },
+    ...legal(hansulab, JAN_APPS, JAN_APPS),
+  },
+  wurfpfad: {
+    product: { updated: JAN_APPS, copy: wurfpfad.product, wide: "ipad-02", phones: ["iphone-03", "iphone-04"] },
+    ...legal(wurfpfad, JAN_APPS, JAN_APPS),
+  },
+  otomasu: {
+    product: { updated: JAN_APPS, copy: otomasu.product, wide: "ipad-02", phones: ["iphone-03", "iphone-04"] },
+    ...legal(otomasu, JAN_APPS, JAN_APPS),
+  },
   wattpane: {
     product: { updated: UPDATED, copy: wattpane, wide: "ipad-02", phones: ["iphone-03", "iphone-05"], showEnd: "iphone-05" },
     ...legal(wattpaneLegal, "2026-12-16"),

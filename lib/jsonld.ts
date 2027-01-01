@@ -30,10 +30,10 @@ function software(app: App, lang: string, page: Page) {
     inLanguage: app.appLangs,
     featureList: c.features.map((f) => f.title),
     author,
-    // The app itself is free. The one-time upgrade is described in the text, not offered as the app's price.
+    // List the download price only. Optional upgrades are described in the text.
     ...(app.storeUrl && {
       downloadUrl: app.storeUrl,
-      offers: { "@type": "Offer", price: "0", priceCurrency: Object.keys(app.price)[0] ?? "USD", url: app.storeUrl },
+      offers: { "@type": "Offer", price: app.paidDownload ? String(Object.values(app.price)[0]) : "0", priceCurrency: Object.keys(app.price)[0] ?? "USD", url: app.storeUrl },
     }),
   };
 }
