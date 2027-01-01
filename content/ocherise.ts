@@ -8,7 +8,7 @@ export const product: Record<string, ProductCopy> = {
     title: "OcheRise — An offline darts career for iPhone and iPad",
     description: "Play short double-out matches against nine fictional rivals. Revisit a missed checkout, compare the two throws and keep your original result.",
     h1: "One dart left. Can you take out 32?",
-    lead: "You started on 62. A single 10 and a single 20 leave you double 16. Drag to aim, hold still and lift as the marker swings back over the wire. Miss it and you can practise that very dart after the match.",
+    lead: "You started on 62. A single 10 and a single 20 leave you double 16. Drag to aim, hold still and lift as the marker swings back over the wire. If you lose a leg, OcheRise picks a key dart to try again after the match.",
     heroAlt: "The opening match against Tarn at sunset, with the dartboard above the harbour and the Step up button below.",
     demoNote: "The screens show example matches. The players and tournaments are fictional.",
     pricing: "The opening match and practice are free. Full Career is a one-time purchase.",
